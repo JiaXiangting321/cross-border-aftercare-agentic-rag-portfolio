@@ -1,0 +1,12 @@
+{
+  "answer": "请提供购买站点和付款日期。",
+  "answer_citationless": "请提供购买站点和付款日期。",
+  "pre_answer_reasoning": null,
+  "tool_calls": [],
+  "top_documents": [],
+  "citation_info": [],
+  "message_id": 1740,
+  "chat_session_id": "711b2bb9-065e-413e-a9e1-86c39d923cda",
+  "incognito": false,
+  "error_msg": null
+}

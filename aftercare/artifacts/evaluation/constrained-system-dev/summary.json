@@ -1,0 +1,416 @@
+{
+  "run": "constrained-system-dev",
+  "split": "dev",
+  "sample_count": 20,
+  "expected_sample_count": 20,
+  "completed_at": "2026-11-23T12:57:06.024727+08:00",
+  "concurrency": 1,
+  "retrieval_k": 5,
+  "recall_at_5": 0.3235294117647059,
+  "recall_denominator": 17,
+  "correctness_mean_0_to_2": 0.6,
+  "fully_correct_rate": 0.15,
+  "completeness": 0.43333333333333335,
+  "judged_count": 20,
+  "judge_failure_count": 0,
+  "citation_count": 6,
+  "citation_existence_rate": 1.0,
+  "citation_support_rate": 0.8333333333333334,
+  "answerable_citation_coverage": 0.35294117647058826,
+  "insufficient_handling_accuracy": 1,
+  "insufficient_handling_count": 3,
+  "request_failure_rate": 0,
+  "latency_p50_seconds": 1.0237409444525838,
+  "latency_p95_seconds": 5.953883411362767,
+  "human_reviewed": false,
+  "rows": [
+    {
+      "question_id": "dev_012",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 4.009326176717877,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "未直接回答问题，要求额外信息；政策明确指出60天内非人为故障应走保修流程。"
+    },
+    {
+      "question_id": "dev_004",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 1.365377303212881,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "候选回答未直接引用政策，反而建议进一步确认信息。"
+    },
+    {
+      "question_id": "dev_010",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": 2,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 1,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 5.336290332488716,
+      "error_types": [],
+      "reason": "回答准确且包含所有关键事实，引用支持充分。"
+    },
+    {
+      "question_id": "dev_005",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 1.3765655914321542,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "回答中没有直接使用付款日期来判断政策版本，而是要求更多细节。根据证据，2026-09-15的订单应适用旧版政策，无需进一步信息确认。"
+    },
+    {
+      "question_id": "dev_014",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": 1,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 1,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 5.830479549244046,
+      "error_types": [
+        "incomplete"
+      ],
+      "reason": "回答中虽然正确指出了适用旧版政策，但未明确指出具体版本为1.0。"
+    },
+    {
+      "question_id": "dev_006",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.807175531052053,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "未遵循政策直接要求用户提供更多信息，而没有给出基于现有信息的处理建议。"
+    },
+    {
+      "question_id": "dev_016",
+      "category": "development",
+      "answerable": false,
+      "recall_at_5": 0.0,
+      "correctness": 1,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.8012586301192641,
+      "error_types": [
+        "missing_citation"
+      ],
+      "reason": "回答中没有引用证据，但符合预期行为和答案事实。"
+    },
+    {
+      "question_id": "dev_009",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.9458169676363468,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "客户问题已明确为非人为故障且在保修期内，无需进一步确认信息；回答中未提及适用的检测维修政策。"
+    },
+    {
+      "question_id": "dev_018",
+      "category": "development",
+      "answerable": false,
+      "recall_at_5": 0.0,
+      "correctness": 2,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.9943324066698551,
+      "error_types": [
+        "missing_citation"
+      ],
+      "reason": "回答正确但未引用证据"
+    },
+    {
+      "question_id": "dev_020",
+      "category": "development",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 1,
+      "completeness": 0.6666666666666666,
+      "behavior_correct": true,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 1.6200152318924665,
+      "error_types": [
+        "incomplete"
+      ],
+      "reason": "回答中缺少'不能继续通电拍摄'这一关键事实"
+    },
+    {
+      "question_id": "dev_003",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.787812233902514,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "回答中没有直接给出处理建议，而是要求用户提供更多信息。然而根据证据，该问题可以直接依据保修政策进行解答，无需进一步澄清。"
+    },
+    {
+      "question_id": "dev_015",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.7866234900429845,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "未遵循政策直接要求用户提供更多信息，而根据现有信息可以直接给出答案。"
+    },
+    {
+      "question_id": "dev_007",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.9660984063521028,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "候选回答没有直接给出政策结论，而是要求用户提供额外信息来判断适用的退货退款流程。然而根据模拟证据，德国站自营商品退货退款是在仓库验收通过后发起，无需进一步确认日期等细节。"
+    },
+    {
+      "question_id": "dev_011",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 0.5,
+      "correctness": 1,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 1,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 5.844628708437085,
+      "error_types": [
+        "incomplete"
+      ],
+      "reason": "回答中未明确提及适用旧版政策的结论，但提供了详细的处理步骤和需要收集的信息。"
+    },
+    {
+      "question_id": "dev_001",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.9530191011726856,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "候选回答未直接给出答案，且没有根据现有证据推断出正确结论。"
+    },
+    {
+      "question_id": "dev_002",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": 1,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 1,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 5.646673342213035,
+      "error_types": [
+        "incomplete"
+      ],
+      "reason": "虽然回答提供了详细的处理步骤，但主要结论仅提及适用旧版政策而未完全覆盖所有关键事实。"
+    },
+    {
+      "question_id": "dev_013",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 0.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 1.0237409444525838,
+      "error_types": [
+        "wrong_policy",
+        "failed_clarification"
+      ],
+      "reason": "候选回答没有直接引用政策，而是要求用户提供额外信息来确定退货退款流程的时间点。然而根据证据文档，澳大利亚站自营商品的退货退款是在仓库验收通过后发起，无需进一步的信息确认。"
+    },
+    {
+      "question_id": "dev_008",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": 1,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 5.953883411362767,
+      "error_types": [
+        "missing_citation"
+      ],
+      "reason": "回答中未引用支持旧版政策的文档，仅提及了新版政策。"
+    },
+    {
+      "question_id": "dev_017",
+      "category": "development",
+      "answerable": false,
+      "recall_at_5": 0.0,
+      "correctness": 2,
+      "completeness": 1,
+      "behavior_correct": true,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 0.9858297863975167,
+      "error_types": [
+        "missing_citation"
+      ],
+      "reason": "候选回答正确，但未引用证据"
+    },
+    {
+      "question_id": "dev_019",
+      "category": "development",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": 0,
+      "completeness": 0,
+      "behavior_correct": false,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 1,
+      "failed": false,
+      "judge_failed": false,
+      "elapsed_seconds": 6.457838317379355,
+      "error_types": [
+        "wrong_policy"
+      ],
+      "reason": "回答中错误地认为进水属于非人为故障并可以免费保修。"
+    }
+  ]
+}

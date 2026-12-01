@@ -1,0 +1,14 @@
+{
+  "fixed_before_holdout": true,
+  "retrieval_k": 5,
+  "answer_model": "qwen2.5:7b",
+  "embedding_model": "ibm-granite/granite-embedding-97m-multilingual-r2",
+  "candidate_limit": "unchanged native SearchToolOverrideKwargs.num_hits",
+  "variants": ["off", "region", "policy"],
+  "selection_data": "dev_recall_v2.jsonl only",
+  "eligibility": "Recall@5 >= off; correctness mean >= off - 0.10; request failure rate <= off",
+  "ordering": ["Recall@5 descending", "correctness descending", "citation support descending", "P95 ascending"],
+  "if_no_eligible_optimization": "retain off and report failure to meet target",
+  "old_test": "Retired diagnostic/regression set, never presented as a new independent test",
+  "new_holdout": "test_recall_v2.jsonl; no selection or tuning after prediction begins"
+}

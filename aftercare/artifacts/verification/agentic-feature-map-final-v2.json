@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "feature_map_stdout": "",
+  "stale_docs_stdout": "",
+  "method": "Standard checks using temporary Git index and object store containing new cited files; actual repository index/objects untouched. Default index-only check sees unstaged additions as missing.",
+  "pre_commit": "CLI unavailable; complete pre-commit not run"
+}

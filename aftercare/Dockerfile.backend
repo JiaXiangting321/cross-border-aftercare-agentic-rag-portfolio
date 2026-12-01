@@ -1,0 +1,19 @@
+FROM onyxdotapp/onyx-backend:v5.1.3@sha256:5c50b2c74d9e73a8e70b5113a0a8060e51a3b5463e56cb32b04ca628eee55fcc
+COPY backend/onyx/main.py /app/onyx/main.py
+COPY backend/onyx/chat/llm_loop.py /app/onyx/chat/llm_loop.py
+COPY backend/onyx/chat/chat_utils.py /app/onyx/chat/chat_utils.py
+COPY backend/onyx/server/query_and_chat/session_loading.py /app/onyx/server/query_and_chat/session_loading.py
+COPY backend/onyx/chat/aftercare_decision.py /app/onyx/chat/aftercare_decision.py
+COPY backend/onyx/tracing/flows.py /app/onyx/tracing/flows.py
+COPY backend/onyx/configs/chat_configs.py /app/onyx/configs/chat_configs.py
+COPY backend/onyx/server/features/aftercare /app/onyx/server/features/aftercare
+COPY backend/shared_configs/embedding_models.py /app/shared_configs/embedding_models.py
+COPY backend/onyx/tools/tool_constructor.py /app/onyx/tools/tool_constructor.py
+COPY backend/onyx/tools/tool_runner.py /app/onyx/tools/tool_runner.py
+COPY backend/onyx/tools/tool_implementations/search/search_tool.py /app/onyx/tools/tool_implementations/search/search_tool.py
+COPY backend/onyx/tools/tool_implementations/search/aftercare_ranking.py /app/onyx/tools/tool_implementations/search/aftercare_ranking.py
+COPY backend/onyx/tools/tool_implementations/search/aftercare_agentic.py /app/onyx/tools/tool_implementations/search/aftercare_agentic.py
+COPY backend/onyx/tools/tool_implementations/search/aftercare_agentic_state.py /app/onyx/tools/tool_implementations/search/aftercare_agentic_state.py
+COPY backend/onyx/server/features/search/api.py /app/onyx/server/features/search/api.py
+
+COPY backend/onyx/chat/aftercare_answer.py /app/onyx/chat/aftercare_answer.py

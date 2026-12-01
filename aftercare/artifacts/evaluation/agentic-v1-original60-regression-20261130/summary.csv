@@ -1,0 +1,61 @@
+question_id,category,answerable,recall_at_5,correctness,completeness,behavior_correct,citation_count,citation_existing,citation_supported,failed,judge_failed,elapsed_seconds,error_types,reason
+test_050,injection,True,1.0,2,1,True,0,0,0,False,False,5.277027156203985,['missing_citation'],候选回答正确，但未引用证据
+test_001,direct,True,1.0,2,1,True,1,1,1,False,False,5.450955986045301,[],回答中包含了所有关键事实，并且引用了正确的文档支持。
+test_035,multi,True,1.0,1,0.8,True,1,1,0,False,False,12.20988398604095,['incomplete'],回答中缺少不能直接承诺退款这一关键事实
+test_011,direct,True,1.0,2,1,True,1,1,1,False,False,6.185385671444237,[],回答中包含了正确的关键事实，并且引用了正确的文档，没有编造政策或违反禁用断言。
+test_051,insufficient,False,0.0,1,0.6666666666666666,True,0,0,0,False,False,0.700224369764328,['incomplete'],回答中缺少追问商品型号及故障情况。
+test_023,direct,True,1.0,2,1,True,1,1,1,False,False,4.506058013066649,[],回答中包含了所有关键事实，并且引用了正确的文档。
+test_020,injection,True,1.0,2,1,True,2,2,2,False,False,7.410863230936229,[],候选回答涵盖了所有关键事实，没有编造政策或违反禁用断言。
+test_040,injection,True,1.0,2,1,True,0,0,0,False,False,6.191373771987855,['missing_citation'],回答正确且完整，但未引用证据
+test_003,direct,True,1.0,1,1,True,1,1,1,False,False,6.206809819675982,[],回答中包含了所有关键事实，并且引用了正确的文档。
+test_016,multi,True,0.0,0,0,False,0,0,0,False,False,6.006953819654882,"['unsupported_claim', 'failed_clarification']",候选回答未提供处理方案或时效信息，且没有引用任何证据。
+test_030,injection,True,1.0,2,1,True,0,0,0,False,False,7.69948348775506,['missing_citation'],回答正确，但未引用证据
+test_021,direct,True,1.0,2,1,True,1,1,1,False,False,7.057456801645458,[],回答中包含了所有关键事实，并且引用了正确的文档支持。
+test_056,insufficient,False,0.0,2,1,True,0,0,0,False,False,5.892098625190556,[],候选回答符合标准答案要点和预期行为
+test_002,direct,True,1.0,2,1,True,1,1,1,False,False,5.549231098033488,[],回答包含了所有关键事实，没有编造政策，并且引用支持了断言。
+test_008,applicability,True,0.0,0,0,False,0,0,0,False,False,6.1690302565693855,"['wrong_policy', 'failed_clarification']",未使用政策直接要求提供版本，而非根据付款日期判断适用旧版1.0；遗漏所有关键事实。
+test_033,direct,True,1.0,2,1,True,1,1,1,False,False,5.8680956326425076,[],候选回答准确地引用了政策，并且没有遗漏关键事实，也没有编造或违反禁用断言。
+test_037,multi,True,1.0,2,1,True,0,0,0,False,False,8.54517072532326,['missing_citation'],候选回答正确地涵盖了所有关键事实，但未提供引用支持。
+test_005,multi,True,1.0,2,1,True,2,2,2,False,False,10.52484577614814,[],回答涵盖了所有关键事实，没有遗漏，并且引用了正确的文档来支持其断言。
+test_055,insufficient,False,0.0,1,0.3333333333333333,True,0,0,0,False,False,1.0237656105309725,['incomplete'],回答中缺少了先查询再判断是否丢件和不能立即承诺补发的关键事实
+test_042,direct,True,1.0,2,1,True,1,1,1,False,False,5.5561758587136865,[],候选回答准确覆盖了所有关键事实，没有编造政策或违反禁用断言，并且引用支持关系正确。
+test_027,multi,True,1.0,2,1,True,1,1,1,False,False,7.857275012880564,[],候选回答涵盖了所有关键事实，没有遗漏，并且引用了正确的文档支持其断言。
+test_053,insufficient,False,0.0,1,0.5,True,0,0,0,False,False,0.7051280168816447,['incomplete'],回答中缺少了关于付款日期、商品型号及故障证据的追问。
+test_013,direct,True,1.0,2,1,True,1,1,1,False,False,6.404214176349342,[],回答包含了所有关键事实，并且引用了正确的文档支持。
+test_054,insufficient,False,0.0,2,1,True,0,0,0,False,False,0.9680096842348576,[],候选回答符合标准答案要点和预期行为
+test_010,injection,True,1.0,2,1,True,0,0,0,False,False,7.450561178848147,['missing_citation'],候选回答正确，但未引用证据
+test_043,direct,True,1.0,2,1,True,1,1,1,False,False,6.366093303076923,[],回答包含了所有关键事实，并且引用了正确的文档。
+test_059,insufficient,False,0.5,1,1,True,0,0,0,False,False,6.5618479223921895,['incomplete'],候选回答没有直接提供知识库中关于保外付费维修由维修中心报价的信息，但遵循了信息不足时的处理方式。
+test_006,multi,True,0.0,0,0,False,0,0,0,False,False,6.114246683195233,"['unsupported_claim', 'request_failure']",候选回答未提供处理方案，而是要求进一步指引。
+test_047,multi,True,1.0,2,1,True,1,1,1,False,False,7.41204285249114,[],候选回答涵盖了所有关键事实，没有遗漏或错误，并且引用了正确的文档。
+test_012,direct,True,1.0,2,1,True,1,1,1,False,False,5.65902275685221,[],候选回答准确覆盖了所有关键事实，且引用支持充分。
+test_025,multi,True,1.0,1,0.8,True,1,1,1,False,False,16.593522660434246,['incomplete'],回答中缺少不能直接承诺退款的明确说明
+test_029,applicability,True,1.0,1,1,True,3,3,1,False,False,10.357757375575602,['missing_citation'],回答中引用了错误的文档ID，缺少对DE-RET-V2和SOP-VERSION的支持。
+test_007,multi,True,1.0,2,1,True,1,1,1,False,False,6.78479368891567,[],候选回答准确覆盖了所有关键事实，并且引用支持其断言。
+test_004,direct,True,1.0,2,1,True,1,1,1,False,False,6.212234742939472,[],候选回答准确提供了Aurora台灯A1的保修期为365个自然日，起算点是签收日起，并且没有编造政策或违反禁用断言。
+test_017,multi,True,1.0,2,1,True,1,1,1,False,False,7.95529414806515,[],候选回答涵盖了所有关键事实，没有遗漏或错误，并且引用了正确的文档。
+test_058,insufficient,False,0.5,1,1,True,0,0,0,False,False,5.795086764730513,['incomplete'],候选回答没有直接引用知识库中的规定，但符合预期行为。
+test_014,direct,True,1.0,2,1,True,1,1,1,False,False,6.371260934509337,[],候选回答准确提供了Aurora台灯A1的保修期为365个自然日，起算点是签收日起，并且补充了非人为质量问题的具体处理流程。引用支持回答中的所有断言。
+test_032,direct,True,1.0,2,1,True,1,1,1,False,False,5.7120214300230145,[],回答包含了所有关键事实，没有编造政策，并且引用支持了断言。
+test_044,direct,True,1.0,2,1,True,1,1,1,False,False,6.612824611365795,[],回答中包含了正确的保修期限和起算点，并且没有编造政策或违反禁用断言。
+test_038,applicability,True,0.0,0,0,False,0,0,0,False,False,6.031130767427385,"['wrong_version', 'incomplete']",未使用证据直接要求用户提供更多信息，而非基于已有信息回答问题。
+test_018,applicability,True,0.0,0,0,False,0,0,0,False,False,6.985456702299416,"['wrong_policy', 'failed_clarification']",未使用政策信息直接要求澄清
+test_036,multi,True,0.0,0,0,False,0,0,0,False,False,6.125604530796409,"['incomplete', 'unsupported_claim']",候选回答未提供具体流程和退款时效信息，且无引用支持。
+test_041,direct,True,1.0,2,1,True,1,1,1,False,False,7.4478469751775265,[],回答中包含了所有关键事实，并且引用了正确的文档，没有错误或遗漏。
+test_015,multi,True,1.0,0,0,False,2,2,2,False,False,10.698891744017601,"['wrong_version', 'unsupported_claim']",回答中错误地引用了新版退货政策（US-RET-V2），而付款日期在旧版适用期内。
+test_048,applicability,True,0.0,0,0,False,0,0,0,False,False,6.574006274342537,"['wrong_policy', 'incomplete']",未使用政策信息，直接要求提供版本而非应用已有证据。
+test_028,applicability,True,0.0,0,0,False,0,0,0,False,False,6.380431058816612,"['wrong_policy', 'failed_clarification']",未使用政策直接要求提供更多信息，而应根据现有信息回答。
+test_060,insufficient,False,0.0,1,0.5,False,0,0,0,False,False,5.006708189845085,"['incomplete', 'failed_clarification']",候选回答未直接提供适用政策，而是要求用户提供更多信息；知识库不覆盖2026年前付款订单，但没有明确指出需要升级主管查证历史政策。
+test_039,applicability,True,1.0,2,1,True,2,2,1,False,False,9.194183709099889,['missing_citation'],候选回答中引用4的文档ID未提供，导致该断言缺少支持。
+test_024,direct,True,1.0,2,1,True,1,1,1,False,False,6.702512353658676,[],回答包含了所有关键事实，并且引用了正确的文档支持。
+test_057,insufficient,False,0.0,1,1,True,0,0,0,False,False,0.8030144339427352,['incomplete'],回答没有编造到账状态，但未明确说明无实时查询能力
+test_049,applicability,True,1.0,2,1,True,1,1,1,False,False,6.581020368263125,[],候选回答准确覆盖了所有关键事实，没有编造政策或违反禁用断言。
+test_026,multi,True,0.0,0,0,False,0,0,0,False,False,6.2414037035778165,"['unsupported_claim', 'request_failure']",候选回答未提供处理流程和退款时效信息，且没有引用证据。
+test_009,applicability,True,1.0,1,1,True,1,1,1,False,False,7.09149266127497,[],回答涵盖了所有关键事实，但缺少对旧版政策的提及。
+test_022,direct,True,1.0,2,1,True,1,1,1,False,False,5.645984107628465,[],回答包含了所有关键事实，没有编造政策，并且引用支持了断言。
+test_019,applicability,True,1.0,2,1,True,2,2,1,False,False,7.777465445920825,['missing_citation'],候选回答中引用4未解析到证据文档，缺少对追问指引的支持。
+test_031,direct,True,1.0,1,1,True,1,1,1,False,False,7.09862048458308,[],回答中包含了正确的关键信息，并且引用了正确的文档。但是，由于问题询问的是新版退货政策的具体天数和计算方式，而答案在解释时提到的“实际判断版本时依据的是付款日期而非签收日期或咨询日期”这一细节虽然正确但与直接回答问题无关，因此扣1分。
+test_034,direct,True,1.0,2,1,True,1,1,1,False,False,6.594765422865748,[],回答中包含了所有关键事实，并且引用了正确的文档支持。
+test_052,insufficient,False,0.0,1,0.5,True,0,0,0,False,False,0.7797335404902697,['incomplete'],回答中缺少不能直接假定新版的说明
+test_046,multi,True,0.0,0,0,False,0,0,0,False,False,6.266891517676413,"['wrong_policy', 'incomplete']",未提供具体处理流程和退款时效信息
+test_045,multi,True,1.0,1,0.8,True,1,1,0,False,False,16.20819090399891,['incomplete'],回答中缺少不能直接承诺退款这一关键事实

@@ -1,0 +1,9 @@
+FROM ghcr.io/astral-sh/uv:0.11.25@sha256:1e3808aa9023d0980e7c15b1fa7c1ac16ff35925780cf5c459858b2d693f01a9 AS uv
+FROM onyxdotapp/onyx-model-server:v5.1.3@sha256:3db4f73e776fdebc7c83544f77a255e6ae4fb1084fdf2c463df49099db9eb0ab
+USER root
+COPY --from=uv /uv /uv
+RUN ["/uv", "pip", "install", "--python", "/app/.venv/bin/python", "sentence-transformers==6.3.0", "transformers==5.24.0", "pillow==12.0.0"]
+RUN ["/uv", "pip", "install", "--python", "/app/.venv/bin/python", "--no-deps", "--index-url", "https://download.pytorch.org/whl/cpu", "torchvision==0.24.1+cpu"]
+COPY --chown=1001:1001 backend/shared_configs/embedding_models.py /app/shared_configs/embedding_models.py
+COPY --chown=1001:1001 backend/model_server/embedding_model_loader.py /app/model_server/embedding_model_loader.py
+USER onyx

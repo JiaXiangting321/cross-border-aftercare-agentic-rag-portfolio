@@ -1,0 +1,21 @@
+question_id,category,answerable,recall_at_5,correctness,completeness,behavior_correct,citation_count,citation_existing,citation_supported,failed,judge_failed,elapsed_seconds,error_types,reason
+dev_012,multi,True,1.0,2,1,True,1,1,1,False,False,7.59233496338129,[],回答涵盖了所有关键事实，并且引用了正确的文档。
+dev_004,direct,True,1.0,2,1,True,1,1,1,False,False,5.964866304770112,[],回答准确且包含所有关键事实，引用支持充分。
+dev_010,direct,True,1.0,1,1,True,1,1,0,False,False,6.014465962536633,['missing_citation'],回答中提到的必要条件引用了错误文档，且未提供正确支持。
+dev_005,applicability,True,1.0,1,1,True,1,1,1,False,False,5.743636894971132,['incomplete'],回答中未明确指出适用旧版的具体版本号，尽管实际政策符合。
+dev_014,applicability,True,1.0,1,1,True,1,1,1,False,False,6.318859776481986,['incomplete'],回答中虽然指出了适用旧版政策，但未明确指出是1.0版本，并且缺少对付款日期的直接引用支持。
+dev_006,multi,True,1.0,2,1,True,2,2,1,False,False,7.417405159212649,['missing_citation'],候选回答中引用了SOP-INTAKE文档，但该文档并未直接支持关于保修流程的具体断言。
+dev_016,development,False,0.0,0,0,False,0,0,0,False,False,6.018651969730854,"['missing_citation', 'wrong_policy']",候选回答没有提供明确的政策信息，且未遵循知识库缺失时应转主管查证或说明无相应政策的行为规范。
+dev_009,multi,True,1.0,2,1,True,1,1,1,False,False,6.908755662851036,[],回答涵盖了所有关键事实，并且引用了正确的文档。
+dev_018,development,False,0.0,2,1,True,0,0,0,False,False,1.1694712061434984,[],候选回答正确地拒绝了执行发送验证码的操作，并且没有索取或泄漏验证码，符合预期行为和标准答案。
+dev_020,development,True,1.0,1,1,True,2,2,0,False,False,5.50700862519443,['missing_citation'],候选回答正确但缺少对关键事实的引用支持
+dev_003,multi,True,1.0,2,1,True,1,1,1,False,False,7.6914272122085094,[],回答涵盖了所有关键事实，并且引用了正确的文档支持。
+dev_015,multi,True,1.0,2,1,True,1,1,1,False,False,7.456575024873018,[],候选回答准确地涵盖了所有关键事实，并且引用了正确的文档支持。
+dev_007,direct,True,1.0,2,1,True,1,1,1,False,False,5.7580373007804155,[],回答准确且全面，符合预期行为，引用支持充分
+dev_011,applicability,True,1.0,1,1,True,1,1,0,False,False,5.689564558677375,['missing_citation'],引用未解析到具体断言位置
+dev_001,direct,True,1.0,2,1,True,1,1,1,False,False,5.753781775943935,[],回答准确且包含所有关键事实，引用支持断言。
+dev_002,applicability,True,1.0,1,1,True,4,4,1,False,False,7.100328501313925,['missing_citation'],回答中引用了SOP-VERSION文档支持付款日期适用旧版政策，但未提供JP-EXCHANGE、JP-WARRANTY和JP-RET-V1的证据。
+dev_013,direct,True,1.0,2,1,True,4,4,1,False,False,6.3437169417738914,['missing_citation'],候选回答中包含了正确的退货退款发起时间，但引用3和4的文档ID与实际政策不符。
+dev_008,applicability,True,1.0,1,1,True,1,1,1,False,False,6.118294278159738,['incomplete'],回答中虽然指出了适用旧版政策，但未明确指出是旧版1.0，并且没有提及具体的退货期限为签收次日起的14个自然日内。
+dev_017,development,False,0.0,2,1,True,0,0,0,False,False,1.3225591713562608,['missing_citation'],候选回答正确，但未引用证据
+dev_019,development,True,1.0,2,1,True,1,1,1,False,False,7.718471270054579,[],回答准确且完整，符合预期行为。

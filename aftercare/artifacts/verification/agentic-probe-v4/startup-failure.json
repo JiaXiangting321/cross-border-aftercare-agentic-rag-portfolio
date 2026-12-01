@@ -1,0 +1,5 @@
+{
+  "stage": "candidate-startup",
+  "error": "API initialization exceeded 240s; proxy returned HTTP 502 before model request",
+  "diagnosis": "Process waited in balance_dirty_pages while writing Python bytecode; main module import later completed. Disable bytecode writes in candidate Compose."
+}

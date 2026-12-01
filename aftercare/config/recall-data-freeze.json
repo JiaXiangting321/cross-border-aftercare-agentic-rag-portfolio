@@ -1,0 +1,12 @@
+{
+  "seed": 2026112402,
+  "hashes": {
+    "dev_recall_v2.jsonl": "7d7250bb142b57e92a6efad06a660f899a58f39a8868b54905efa160319ad480",
+    "test_recall_v2.jsonl": "e6b597987c56b6659f249c18c529ab9beced07db232eba3623bce8c8785cfa59"
+  },
+  "dev_count": 40,
+  "holdout_count": 60,
+  "dev_provenance": "20 original development questions plus 20 retired original-test questions; development only",
+  "holdout_scope": "New wording and dates over the same mock policies; no claim of a new business distribution",
+  "selection_policy": "Choose on development only; holdout collected once per frozen baseline/final. Do not alter gold or tune on holdout."
+}

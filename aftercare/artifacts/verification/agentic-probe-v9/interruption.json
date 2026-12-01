@@ -1,0 +1,5 @@
+{
+  "status": "interrupted",
+  "reason": "GPU6 availability fell; 14B partially offloaded, probe stopped before second response. First saved response retained. Candidate moved to GPU4 and simplified to a single 14B model.",
+  "counts_as_quality_score": false
+}

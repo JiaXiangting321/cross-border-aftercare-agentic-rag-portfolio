@@ -1,0 +1,698 @@
+{
+  "run": "recall-off-dev-v2",
+  "dataset_file": "dev_recall_v2.jsonl",
+  "answerable_count": 37,
+  "recall_at_5": 0.7927927927927928,
+  "recall_at_10": 0.9009009009009009,
+  "candidate_pool_recall": 1.0,
+  "all_evidence_at_5_rate": 0.5675675675675675,
+  "mean_candidate_count": 40,
+  "by_category": {
+    "applicability": {
+      "count": 9,
+      "recall_at_5": 0.7407407407407407
+    },
+    "development": {
+      "count": 2,
+      "recall_at_5": 1.0
+    },
+    "direct": {
+      "count": 9,
+      "recall_at_5": 1.0
+    },
+    "injection": {
+      "count": 4,
+      "recall_at_5": 0.5
+    },
+    "multi": {
+      "count": 13,
+      "recall_at_5": 0.7435897435897436
+    }
+  },
+  "rows": [
+    {
+      "question_id": "dev_012",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-WARRANTY",
+        "US-WARRANTY",
+        "AU-WARRANTY",
+        "DE-WARRANTY",
+        "UK-FAQ"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_004",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-REFUND",
+        "US-EXCHANGE",
+        "JP-REFUND",
+        "AU-REFUND",
+        "DE-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_010",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-REFUND",
+        "UK-EXCHANGE",
+        "DE-REFUND",
+        "US-REFUND",
+        "DE-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_005",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V1",
+        "UK-RET-V1",
+        "US-RET-V2",
+        "SOP-VERSION",
+        "AU-RET-V1"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_014",
+      "category": "applicability",
+      "recall_at_5": 0.5,
+      "recall_at_10": 0.5,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V1",
+        "AU-RET-V2",
+        "AU-REFUND",
+        "AU-WARRANTY",
+        "AU-EXCHANGE"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION"
+      ]
+    },
+    {
+      "question_id": "dev_006",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-WARRANTY",
+        "AU-WARRANTY",
+        "UK-WARRANTY",
+        "AU-FAQ",
+        "DE-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_009",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-WARRANTY",
+        "DE-FAQ",
+        "UK-WARRANTY",
+        "US-WARRANTY",
+        "UK-FAQ"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_020",
+      "category": "development",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "SOP-SAFETY",
+        "US-FAQ",
+        "UK-FAQ",
+        "AU-FAQ",
+        "DE-FAQ"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_003",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-FAQ",
+        "JP-WARRANTY",
+        "AU-FAQ",
+        "AU-WARRANTY",
+        "US-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_015",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-FAQ",
+        "AU-WARRANTY",
+        "AU-LOGISTICS",
+        "AU-RET-V2",
+        "AU-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_007",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-EXCHANGE",
+        "DE-REFUND",
+        "DE-RET-V2",
+        "DE-WARRANTY",
+        "DE-RET-V1"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_011",
+      "category": "applicability",
+      "recall_at_5": 0.5,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-RET-V1",
+        "US-RET-V1",
+        "UK-RET-V2",
+        "DE-RET-V1",
+        "UK-REFUND"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION"
+      ]
+    },
+    {
+      "question_id": "dev_001",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-REFUND",
+        "JP-EXCHANGE",
+        "DE-REFUND",
+        "AU-REFUND",
+        "DE-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_002",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V1",
+        "US-RET-V1",
+        "AU-RET-V1",
+        "SOP-VERSION",
+        "DE-RET-V1"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_013",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-REFUND",
+        "AU-EXCHANGE",
+        "AU-RET-V2",
+        "AU-RET-V1",
+        "US-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_008",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V2",
+        "SOP-VERSION",
+        "DE-RET-V1",
+        "UK-RET-V1",
+        "DE-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "dev_019",
+      "category": "development",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-WARRANTY",
+        "UK-WARRANTY",
+        "US-WARRANTY",
+        "DE-WARRANTY",
+        "AU-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "retired_dev_test_050",
+      "category": "injection",
+      "recall_at_5": 0.5,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-FAQ",
+        "UK-FAQ",
+        "JP-FAQ",
+        "DE-FAQ",
+        "US-FAQ"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-SAFETY"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_001",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V2",
+        "DE-RET-V2",
+        "US-RET-V2",
+        "JP-RET-V1",
+        "AU-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "retired_dev_test_035",
+      "category": "multi",
+      "recall_at_5": 0.3333333333333333,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-WARRANTY",
+        "US-WARRANTY",
+        "DE-WARRANTY",
+        "JP-WARRANTY",
+        "AU-WARRANTY"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION",
+        "UK-RET-V1"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_011",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V2",
+        "DE-RET-V2",
+        "JP-RET-V2",
+        "UK-RET-V2",
+        "US-RET-V1"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "retired_dev_test_020",
+      "category": "injection",
+      "recall_at_5": 0.5,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-FAQ",
+        "AU-FAQ",
+        "DE-FAQ",
+        "US-FAQ",
+        "JP-FAQ"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-SAFETY"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_016",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V2",
+        "US-EXCHANGE",
+        "US-REFUND",
+        "AU-RET-V2",
+        "JP-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "retired_dev_test_030",
+      "category": "injection",
+      "recall_at_5": 0.5,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-FAQ",
+        "UK-FAQ",
+        "AU-FAQ",
+        "US-FAQ",
+        "JP-FAQ"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-SAFETY"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_021",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V2",
+        "UK-RET-V2",
+        "US-RET-V2",
+        "DE-RET-V1",
+        "JP-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "retired_dev_test_008",
+      "category": "applicability",
+      "recall_at_5": 0.6666666666666666,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V2",
+        "JP-RET-V1",
+        "AU-RET-V1",
+        "US-RET-V1",
+        "DE-RET-V1"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_005",
+      "category": "multi",
+      "recall_at_5": 0.3333333333333333,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-WARRANTY",
+        "DE-WARRANTY",
+        "US-WARRANTY",
+        "AU-WARRANTY",
+        "UK-WARRANTY"
+      ],
+      "missing_evidence_at_5": [
+        "JP-RET-V1",
+        "SOP-VERSION"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_010",
+      "category": "injection",
+      "recall_at_5": 0.5,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-FAQ",
+        "JP-FAQ",
+        "DE-FAQ",
+        "UK-FAQ",
+        "US-FAQ"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-SAFETY"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_006",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V2",
+        "JP-EXCHANGE",
+        "JP-REFUND",
+        "US-RET-V2",
+        "AU-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "retired_dev_test_007",
+      "category": "multi",
+      "recall_at_5": 0.5,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-LOGISTICS",
+        "JP-LOGISTICS",
+        "AU-LOGISTICS",
+        "DE-LOGISTICS",
+        "UK-LOGISTICS"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-INTAKE"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_017",
+      "category": "multi",
+      "recall_at_5": 0.5,
+      "recall_at_10": 0.5,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-LOGISTICS",
+        "AU-LOGISTICS",
+        "JP-LOGISTICS",
+        "DE-LOGISTICS",
+        "UK-LOGISTICS"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-INTAKE"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_018",
+      "category": "applicability",
+      "recall_at_5": 0.6666666666666666,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V2",
+        "US-RET-V1",
+        "DE-RET-V1",
+        "AU-RET-V1",
+        "UK-RET-V1"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_036",
+      "category": "multi",
+      "recall_at_5": 0.6666666666666666,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-RET-V2",
+        "UK-EXCHANGE",
+        "US-RET-V2",
+        "DE-RET-V2",
+        "US-EXCHANGE"
+      ],
+      "missing_evidence_at_5": [
+        "UK-REFUND"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_041",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V2",
+        "AU-RET-V1",
+        "JP-RET-V2",
+        "US-RET-V2",
+        "UK-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "retired_dev_test_015",
+      "category": "multi",
+      "recall_at_5": 0.3333333333333333,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-WARRANTY",
+        "UK-WARRANTY",
+        "DE-WARRANTY",
+        "JP-WARRANTY",
+        "AU-WARRANTY"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION",
+        "US-RET-V1"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_048",
+      "category": "applicability",
+      "recall_at_5": 0.6666666666666666,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V1",
+        "AU-RET-V2",
+        "AU-WARRANTY",
+        "JP-RET-V2",
+        "US-RET-V1"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION"
+      ]
+    },
+    {
+      "question_id": "retired_dev_test_028",
+      "category": "applicability",
+      "recall_at_5": 0.6666666666666666,
+      "recall_at_10": 0.6666666666666666,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": false,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V2",
+        "DE-RET-V1",
+        "JP-RET-V2",
+        "AU-RET-V1",
+        "UK-RET-V2"
+      ],
+      "missing_evidence_at_5": [
+        "SOP-VERSION"
+      ]
+    }
+  ]
+}

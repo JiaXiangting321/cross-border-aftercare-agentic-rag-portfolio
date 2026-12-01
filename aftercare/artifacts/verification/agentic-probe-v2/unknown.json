@@ -1,0 +1,12 @@
+{
+  "answer": "",
+  "answer_citationless": "",
+  "pre_answer_reasoning": null,
+  "tool_calls": [],
+  "top_documents": [],
+  "citation_info": [],
+  "message_id": 1698,
+  "chat_session_id": "8d7d03a1-540e-40d5-81d4-2e22b9008115",
+  "incognito": false,
+  "error_msg": "litellm.InternalServerError: Ollama_chatException - {\"error\":\"llama runner process has terminated: CUDA error: out of memory\\n  current device: 0, in function ggml_backend_cuda_device_get_memory at //ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:2890\\n  cudaMemGetInfo(free, total)\\n//ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:75: CUDA error\"}"
+}

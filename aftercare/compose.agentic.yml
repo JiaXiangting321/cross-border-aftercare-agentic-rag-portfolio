@@ -1,0 +1,10 @@
+services:
+  api_server:
+    image: aftercare-backend:v5.1.3-agentic24
+    pull_policy: never
+    environment:
+      - PYTHONDONTWRITEBYTECODE=1
+      - AFTERCARE_AGENTIC_ANSWER_REVIEW=false
+      - AFTERCARE_REQUIRE_SEARCH_PERSONA_IDS=2,3,4,5
+      - AFTERCARE_AGENTIC_PLANNER_MODEL=
+      - AFTERCARE_AGENTIC_PERSONA_IDS=${AFTERCARE_AGENTIC_PERSONA_IDS:?Set the configured Agent ID}

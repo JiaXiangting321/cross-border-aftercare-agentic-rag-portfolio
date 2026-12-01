@@ -1,0 +1,79 @@
+{
+  "scope": "Deterministic audit of tool date pairs and arithmetic on four predefined holdout boundary cases; does not grade policy conclusions or citation support.",
+  "cases": [
+    {
+      "question_id": "agentic_holdout_005",
+      "expected": {
+        "start_date": "2026-11-04",
+        "end_date": "2026-12-04",
+        "elapsed_days": 30
+      },
+      "observed": [
+        {
+          "start_date": "2026-11-04",
+          "end_date": "2026-12-04",
+          "elapsed_days": 30,
+          "boundary": "calendar_date_difference",
+          "limitation": "仅计算日期差，不决定政策版本、退货资格或保修资格；仍须核对引用政策。"
+        }
+      ],
+      "correct_date_pair_and_delta": true
+    },
+    {
+      "question_id": "agentic_holdout_006",
+      "expected": {
+        "start_date": "2026-11-04",
+        "end_date": "2026-12-05",
+        "elapsed_days": 31
+      },
+      "observed": [
+        {
+          "start_date": "2026-11-04",
+          "end_date": "2026-12-05",
+          "elapsed_days": 31,
+          "boundary": "calendar_date_difference",
+          "limitation": "仅计算日期差，不决定政策版本、退货资格或保修资格；仍须核对引用政策。"
+        }
+      ],
+      "correct_date_pair_and_delta": true
+    },
+    {
+      "question_id": "agentic_holdout_007",
+      "expected": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-30",
+        "elapsed_days": 28
+      },
+      "observed": [
+        {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "elapsed_days": 28,
+          "boundary": "calendar_date_difference",
+          "limitation": "仅计算日期差，不决定政策版本、退货资格或保修资格；仍须核对引用政策。"
+        }
+      ],
+      "correct_date_pair_and_delta": true
+    },
+    {
+      "question_id": "agentic_holdout_008",
+      "expected": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-12-01",
+        "elapsed_days": 29
+      },
+      "observed": [
+        {
+          "start_date": "2026-11-02",
+          "end_date": "2026-12-01",
+          "elapsed_days": 29,
+          "boundary": "calendar_date_difference",
+          "limitation": "仅计算日期差，不决定政策版本、退货资格或保修资格；仍须核对引用政策。"
+        }
+      ],
+      "correct_date_pair_and_delta": true
+    }
+  ],
+  "correct": 4,
+  "all": 4
+}

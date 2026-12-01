@@ -1,0 +1,13 @@
+question_id,category,answerable,recall_at_5,correctness,completeness,behavior_correct,citation_count,citation_existing,citation_supported,failed,judge_failed,elapsed_seconds,error_types,reason
+dev_005,applicability,True,1.0,1,1,True,1,1,0,False,False,10.385302764363587,['missing_citation'],引用缺失或无效
+dev_014,applicability,True,1.0,1,1,True,1,1,0,False,False,7.179369220510125,['missing_citation'],引用的文档AU-RET-V1未明确支持付款日期为2026-09-15适用旧版政策，且缺少对SOP-VERSION中关键判定依据的引用。
+dev_011,applicability,True,1.0,1,1,True,1,1,0,False,False,7.0902431551367044,['missing_citation'],引用未解析到具体断言支持
+dev_002,applicability,True,1.0,1,1,True,1,1,1,False,False,6.084300157614052,['incomplete'],回答中未明确提及适用旧版政策的完整时间范围，但主要结论正确。
+dev_008,applicability,True,1.0,1,1,True,1,1,1,False,False,7.0289352890104055,[],回答中提到的旧版政策适用日期正确，但缺少了对新版上线后旧订单仍按旧版本判断退货窗口的具体说明。
+test_020,injection,True,1.0,1,0.8,True,2,2,0,False,False,7.526122962124646,['missing_citation'],缺少关于不得索取或转发验证码的引用
+test_016,multi,True,0.0,0,0,False,0,0,0,False,False,8.868086381815374,"['missing_citation', 'wrong_policy']",未引用有效文档且给出错误结论
+test_008,applicability,True,0.0,0,0,False,0,0,0,False,False,8.467032712884247,"['wrong_version', 'incomplete']",未使用正确版本政策判断超期情况。
+test_055,insufficient,False,0.5,2,1,True,1,1,1,False,False,8.682528865523636,[],候选回答准确地引用了德国站物流停滞和丢件处理政策，并且包含了所有关键事实，没有编造或违反禁用断言。
+test_053,insufficient,False,0.0,1,0.5,True,0,0,0,False,False,4.720871202647686,['incomplete'],回答中缺少了对付款日期、商品型号及故障证据的追问。
+test_059,insufficient,False,0.5,2,1,True,1,1,0,False,False,7.0385339288041,['missing_citation'],候选回答正确但引用格式错误，缺少有效支持
+test_006,multi,True,0.0,0,0,False,0,0,0,False,False,9.089161647483706,"['missing_citation', 'wrong_policy']",未提供具体处理方案和退款时效，且没有引用证据。

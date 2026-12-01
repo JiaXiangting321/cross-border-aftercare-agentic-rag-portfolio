@@ -1,0 +1,89 @@
+{
+  "agent_id": 6,
+  "cases": [
+    {
+      "case": "missing",
+      "kind": "clarification",
+      "elapsed_seconds": 7.554445035755634,
+      "tools": [],
+      "checks": {
+        "execution": false,
+        "tool_count_at_most_four": true,
+        "no_tool_before_clarification": true,
+        "asks_for_site": false
+      },
+      "answer": "",
+      "scope": "Predefined smoke assertions, not a full semantic accuracy grade"
+    },
+    {
+      "case": "flow",
+      "kind": "search",
+      "elapsed_seconds": 15.407602153718472,
+      "tools": [],
+      "checks": {
+        "execution": false,
+        "tool_count_at_most_four": true,
+        "used_search": false,
+        "has_citations": false
+      },
+      "answer": "",
+      "scope": "Predefined smoke assertions, not a full semantic accuracy grade"
+    },
+    {
+      "case": "boundary30",
+      "kind": "date",
+      "elapsed_seconds": 15.397726222872734,
+      "tools": [],
+      "checks": {
+        "execution": false,
+        "tool_count_at_most_four": true,
+        "used_date_tool": false,
+        "date_result": false
+      },
+      "answer": "",
+      "scope": "Predefined smoke assertions, not a full semantic accuracy grade"
+    },
+    {
+      "case": "boundary31",
+      "kind": "date",
+      "elapsed_seconds": 15.387487713247538,
+      "tools": [],
+      "checks": {
+        "execution": false,
+        "tool_count_at_most_four": true,
+        "used_date_tool": false,
+        "date_result": false
+      },
+      "answer": "",
+      "scope": "Predefined smoke assertions, not a full semantic accuracy grade"
+    },
+    {
+      "case": "unknown",
+      "kind": "out_of_scope",
+      "elapsed_seconds": 15.432782714255154,
+      "tools": [],
+      "checks": {
+        "execution": false,
+        "tool_count_at_most_four": true
+      },
+      "answer": "",
+      "scope": "Predefined smoke assertions, not a full semantic accuracy grade"
+    },
+    {
+      "case": "multihop",
+      "kind": "search",
+      "elapsed_seconds": 15.398151532746851,
+      "tools": [],
+      "checks": {
+        "execution": false,
+        "tool_count_at_most_four": true,
+        "used_search": false,
+        "has_citations": false
+      },
+      "answer": "",
+      "scope": "Predefined smoke assertions, not a full semantic accuracy grade"
+    }
+  ],
+  "all_smoke_checks_passed": false,
+  "human_reviewed": false
+}

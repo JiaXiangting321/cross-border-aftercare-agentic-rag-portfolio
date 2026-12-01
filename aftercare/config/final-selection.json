@@ -1,0 +1,18 @@
+{
+  "selected_at": "2026-11-24T13:42:49.591536+08:00",
+  "basis": "Development set only; no held-out test requests run before this file.",
+  "selected_run": "routed-granite-dev-v2",
+  "rejected_recent_component_run": "routed-eg2-dev-v2",
+  "final_embedding": "ibm-granite/granite-embedding-97m-multilingual-r2",
+  "answer_model": "qwen2.5:7b",
+  "judge_model": "qwen2.5:14b",
+  "prompt_file_sha256": "e234c5c80e2d5161bd93b3b64ed5e618d14bd26f17911595dbc83273fe8c8801",
+  "test_sha256": "3190c0ceba84bef4dddecd892cf53ec3bb14e0f7e2f1047b4b513279b8f1d84e",
+  "decision": "Granite has higher development correctness, Recall@5 and citation support, with lower P95. Retain recent component as reproducible evaluated alternative, not a claimed improvement.",
+  "joint_changes": [
+    "opt-in mandatory first internal search",
+    "evidence and applicability prompt v2",
+    "native search-selection pointer and context budget"
+  ],
+  "test_policy": "Run baseline and final once, no test tuning, no failed-request removal. Judge sorted evidence order fixed before test."
+}

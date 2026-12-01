@@ -1,0 +1,6 @@
+runtime/
+.env
+.venv/
+__pycache__/
+!artifacts/environment/*.log
+artifacts/environment/systemd-*.log

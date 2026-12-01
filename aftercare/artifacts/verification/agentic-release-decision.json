@@ -1,0 +1,31 @@
+{
+  "enable_default": false,
+  "default_agent_id": 2,
+  "candidate_agent_id": 6,
+  "candidate_status": "opt-in experiment",
+  "basis": "Observed semantic and citation failures. Operational decision after evaluation, not a preregistered numerical improvement gate.",
+  "quality_evidence": "artifacts/evaluation/agentic-final-comparison.json",
+  "holdout_correctness_mean_0_to_2": 1.1,
+  "holdout_citation_support_rate": 0.5,
+  "known_failure_categories": [
+    "unnecessary_clarification",
+    "unsupported_citation",
+    "missing_out_of_scope_boundary",
+    "missing_safety_response"
+  ],
+  "original_acceptance_artifacts_preserved": true,
+  "claims_allowed": [
+    "model-directed bounded action loop",
+    "native tools and persistence",
+    "40 saved evaluated requests",
+    "4 date-pair boundary checks"
+  ],
+  "claims_not_supported": [
+    "quality improvement over original",
+    "production-ready",
+    "MCP integration",
+    "multi-agent system",
+    "autonomous refunds or tickets",
+    "full safety coverage"
+  ]
+}

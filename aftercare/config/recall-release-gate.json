@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-11-24T17:10:22.731833+08:00",
+  "scope": "Deployment acceptance only; selected ranking algorithm remains frozen.",
+  "timing": "After old-set regression showed clarification regression; before new paired holdout quality summaries were inspected.",
+  "conditions": {
+    "recall_at_5_min": 0.8,
+    "correctness_drop_max": 0.1,
+    "citation_support_drop_max": 0.05,
+    "insufficient_handling_must_not_drop": true,
+    "request_failure_must_not_increase": true
+  },
+  "if_failed": "Keep original default Agent behavior; retain selected retrieval strategy as a runnable private comparison Agent. Report regression rather than claiming full quality improvement."
+}

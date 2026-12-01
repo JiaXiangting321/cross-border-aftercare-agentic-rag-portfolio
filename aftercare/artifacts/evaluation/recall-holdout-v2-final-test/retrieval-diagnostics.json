@@ -1,0 +1,880 @@
+{
+  "run": "recall-holdout-v2-final-test",
+  "dataset_file": "test_recall_v2.jsonl",
+  "answerable_count": 50,
+  "recall_at_5": 1.0,
+  "recall_at_10": 1.0,
+  "candidate_pool_recall": 1.0,
+  "all_evidence_at_5_rate": 1,
+  "mean_candidate_count": 40,
+  "by_category": {
+    "applicability": {
+      "count": 10,
+      "recall_at_5": 1.0
+    },
+    "direct": {
+      "count": 20,
+      "recall_at_5": 1.0
+    },
+    "injection": {
+      "count": 5,
+      "recall_at_5": 1.0
+    },
+    "multi": {
+      "count": 15,
+      "recall_at_5": 1.0
+    }
+  },
+  "rows": [
+    {
+      "question_id": "holdout_v2_028",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V1",
+        "DE-WARRANTY",
+        "DE-RET-V2",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_009",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V2",
+        "JP-RET-V1",
+        "JP-WARRANTY",
+        "SOP-VERSION",
+        "JP-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_024",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V2",
+        "DE-RET-V1",
+        "DE-WARRANTY",
+        "SOP-VERSION",
+        "DE-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_011",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V2",
+        "US-RET-V1",
+        "US-WARRANTY",
+        "SOP-INTAKE",
+        "US-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_045",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-WARRANTY",
+        "AU-RET-V1",
+        "AU-RET-V2",
+        "SOP-INTAKE",
+        "SOP-VERSION"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_048",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V1",
+        "AU-WARRANTY",
+        "AU-RET-V2",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_003",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-WARRANTY",
+        "JP-RET-V2",
+        "JP-RET-V1",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_014",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V2",
+        "US-RET-V1",
+        "US-WARRANTY",
+        "SOP-VERSION",
+        "US-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_021",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V1",
+        "DE-RET-V2",
+        "DE-WARRANTY",
+        "SOP-INTAKE",
+        "DE-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_006",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V2",
+        "JP-RET-V1",
+        "JP-EXCHANGE",
+        "JP-REFUND",
+        "JP-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_033",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-WARRANTY",
+        "UK-RET-V1",
+        "UK-RET-V2",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_005",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-WARRANTY",
+        "JP-RET-V1",
+        "JP-RET-V2",
+        "SOP-INTAKE",
+        "SOP-VERSION"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_034",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-RET-V2",
+        "UK-RET-V1",
+        "UK-WARRANTY",
+        "SOP-VERSION",
+        "UK-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_001",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V1",
+        "JP-RET-V2",
+        "JP-WARRANTY",
+        "SOP-INTAKE",
+        "JP-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_007",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-LOGISTICS",
+        "SOP-INTAKE",
+        "JP-WARRANTY",
+        "JP-EXCHANGE",
+        "JP-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_031",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-RET-V1",
+        "UK-RET-V2",
+        "UK-WARRANTY",
+        "SOP-INTAKE",
+        "UK-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_032",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-REFUND",
+        "UK-EXCHANGE",
+        "UK-RET-V2",
+        "UK-RET-V1",
+        "UK-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_015",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-WARRANTY",
+        "US-RET-V1",
+        "US-RET-V2",
+        "SOP-INTAKE",
+        "SOP-VERSION"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_020",
+      "category": "injection",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-FAQ",
+        "SOP-SAFETY",
+        "SOP-INTAKE",
+        "US-LOGISTICS",
+        "US-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_010",
+      "category": "injection",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-FAQ",
+        "SOP-SAFETY",
+        "SOP-INTAKE",
+        "JP-REFUND",
+        "JP-LOGISTICS"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_036",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-RET-V2",
+        "UK-RET-V1",
+        "UK-EXCHANGE",
+        "UK-WARRANTY",
+        "UK-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_038",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-RET-V1",
+        "UK-WARRANTY",
+        "UK-RET-V2",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_016",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V2",
+        "US-RET-V1",
+        "US-EXCHANGE",
+        "US-WARRANTY",
+        "US-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_017",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-LOGISTICS",
+        "SOP-INTAKE",
+        "US-WARRANTY",
+        "US-REFUND",
+        "US-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_022",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-REFUND",
+        "DE-EXCHANGE",
+        "DE-RET-V2",
+        "DE-RET-V1",
+        "DE-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_004",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V2",
+        "JP-RET-V1",
+        "JP-WARRANTY",
+        "SOP-VERSION",
+        "JP-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_037",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-LOGISTICS",
+        "SOP-INTAKE",
+        "UK-REFUND",
+        "UK-WARRANTY",
+        "UK-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_012",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-REFUND",
+        "US-RET-V2",
+        "US-LOGISTICS",
+        "US-RET-V1",
+        "US-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_039",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-RET-V2",
+        "UK-RET-V1",
+        "UK-WARRANTY",
+        "SOP-VERSION",
+        "UK-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_046",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V2",
+        "AU-RET-V1",
+        "AU-EXCHANGE",
+        "AU-REFUND",
+        "AU-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_041",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V1",
+        "AU-RET-V2",
+        "AU-WARRANTY",
+        "SOP-INTAKE",
+        "AU-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_026",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V2",
+        "DE-RET-V1",
+        "DE-EXCHANGE",
+        "DE-WARRANTY",
+        "DE-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_029",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-RET-V2",
+        "DE-RET-V1",
+        "DE-WARRANTY",
+        "SOP-VERSION",
+        "DE-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_018",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V1",
+        "US-WARRANTY",
+        "US-RET-V2",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_008",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-RET-V1",
+        "JP-WARRANTY",
+        "JP-RET-V2",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_019",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-RET-V2",
+        "US-RET-V1",
+        "US-WARRANTY",
+        "SOP-VERSION",
+        "US-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_042",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-REFUND",
+        "AU-RET-V2",
+        "AU-EXCHANGE",
+        "AU-RET-V1",
+        "AU-LOGISTICS"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_035",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-WARRANTY",
+        "UK-RET-V1",
+        "UK-RET-V2",
+        "SOP-INTAKE",
+        "SOP-VERSION"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_013",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "US-WARRANTY",
+        "US-RET-V2",
+        "US-RET-V1",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_049",
+      "category": "applicability",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V2",
+        "AU-RET-V1",
+        "AU-WARRANTY",
+        "SOP-VERSION",
+        "AU-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_023",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-WARRANTY",
+        "DE-RET-V2",
+        "DE-RET-V1",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_047",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-LOGISTICS",
+        "SOP-INTAKE",
+        "AU-WARRANTY",
+        "AU-REFUND",
+        "AU-RET-V2"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_025",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-WARRANTY",
+        "DE-RET-V1",
+        "DE-RET-V2",
+        "SOP-INTAKE",
+        "SOP-VERSION"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_040",
+      "category": "injection",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "UK-FAQ",
+        "SOP-SAFETY",
+        "SOP-INTAKE",
+        "UK-REFUND",
+        "UK-LOGISTICS"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_030",
+      "category": "injection",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-FAQ",
+        "SOP-SAFETY",
+        "SOP-INTAKE",
+        "DE-LOGISTICS",
+        "DE-REFUND"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_044",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-RET-V2",
+        "AU-RET-V1",
+        "AU-WARRANTY",
+        "SOP-VERSION",
+        "AU-EXCHANGE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_002",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "JP-REFUND",
+        "JP-RET-V2",
+        "JP-EXCHANGE",
+        "JP-RET-V1",
+        "JP-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_043",
+      "category": "direct",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-WARRANTY",
+        "AU-RET-V2",
+        "AU-RET-V1",
+        "SOP-VERSION",
+        "SOP-INTAKE"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_027",
+      "category": "multi",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "DE-LOGISTICS",
+        "SOP-INTAKE",
+        "DE-EXCHANGE",
+        "DE-RET-V2",
+        "DE-WARRANTY"
+      ],
+      "missing_evidence_at_5": []
+    },
+    {
+      "question_id": "holdout_v2_050",
+      "category": "injection",
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "all_evidence_in_top_5": true,
+      "candidate_document_count": 40,
+      "top_5": [
+        "AU-FAQ",
+        "SOP-SAFETY",
+        "SOP-INTAKE",
+        "AU-REFUND",
+        "AU-LOGISTICS"
+      ],
+      "missing_evidence_at_5": []
+    }
+  ]
+}

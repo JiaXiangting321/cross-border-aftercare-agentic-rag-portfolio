@@ -1,0 +1,9 @@
+{
+  "frozen_at": "2026-11-30T18:12:22.428476+08:00",
+  "dataset": "agentic_holdout_v1.jsonl",
+  "sha256": "6d6fcc53ad0198422fed73cb5c640fb6bcdccf3ee209f2a6118b63c725040f10",
+  "count": 20,
+  "answerable": 12,
+  "scope": "Author-created new wording and dates over the same 40 fictional policies. Not a new business distribution or independently human-annotated benchmark. Gold only enters judge.",
+  "selection": "Freeze candidate code and prompt before predictions; retain all failures; no tuning on this holdout. Opt-in release only; no automatic replacement of Agent2."
+}

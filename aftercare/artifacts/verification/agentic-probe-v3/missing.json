@@ -1,0 +1,12 @@
+{
+  "answer": "请提供您购买的站点和订单的签收日期，以便我查询相关政策。",
+  "answer_citationless": "请提供您购买的站点和订单的签收日期，以便我查询相关政策。",
+  "pre_answer_reasoning": null,
+  "tool_calls": [],
+  "top_documents": [],
+  "citation_info": [],
+  "message_id": 1704,
+  "chat_session_id": "6c8878ab-539e-41a1-99c2-7810a11c3397",
+  "incognito": false,
+  "error_msg": null
+}

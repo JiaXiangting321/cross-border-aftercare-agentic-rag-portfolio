@@ -1,0 +1,112 @@
+---
+title: "Aftercare Knowledge Assistant"
+description: "Use fictional support policies and inspect saved evaluation results"
+icon: "book"
+---
+
+This project extension helps support staff check fictional aftercare policies. It covers Japan, the United States,
+Germany, the United Kingdom, and Australia. All business documents are simulated examples.
+
+## Ask a policy question
+
+<Steps>
+  <Step title="Open the support Agent">
+    Select **跨境电商售后知识助手** from **Agents** or select a homepage example.
+  </Step>
+
+  <Step title="Provide order details">
+    Enter the site, payment date, delivery date, and issue.
+    The Agent retrieves internal documents before it generates an answer.
+  </Step>
+
+  <Step title="Check the sources">
+    Open the answer sources. Check the document ID, region, and version.
+    Ask for missing details when the answer cannot determine the applicable policy.
+  </Step>
+</Steps>
+
+The knowledge base contains 40 documents about returns, refunds, exchanges, logistics, warranties,
+and support procedures. A payment date selects the policy version. A delivery date determines the return window.
+The model can still make mistakes. Check the policy before you act.
+
+## Inspect an evaluation
+
+Admins open **Admin Panel → Aftercare Evaluation**.
+The page reads saved evaluation artifacts from the authenticated backend. Each run includes the models,
+configuration hash, sample count, time, metrics, and failure cases.
+The page shows a pending state when no report exists. Automatic scores do not indicate that a person reviewed an answer.
+
+## Deployment settings
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `AFTERCARE_EVALUATION_DIR` | `/app/aftercare/evaluation` | Directory containing validated `reports.json` |
+| `AFTERCARE_REQUIRE_SEARCH_PERSONA_IDS` | Empty | Comma-separated Agent IDs that must search before answering |
+
+The mandatory search flow uses the existing internal search tool and access checks.
+The flow fails when the configured Agent cannot access that tool.
+Embedding model changes require the native index rebuild and a separate index.
+The project scripts and full evaluation method are in the repository's `aftercare` directory.
+
+## Prefer applicable policy candidates
+
+The optional aftercare ranking profiles reorder retrieved candidates before document selection.
+The region profile prefers explicitly named sites.
+The policy profile also matches business topics and checks payment dates against policy effective dates.
+Shared support procedures remain candidates. The profiles preserve access checks and the existing result limit.
+Unknown details can still require clarification. Ranking does not guarantee a correct policy decision.
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `AFTERCARE_REGION_RANK_PERSONA_IDS` | Empty | Agent IDs that use region preferences |
+| `AFTERCARE_POLICY_RANK_PERSONA_IDS` | Empty | Agent IDs that use region, topic, and effective-date preferences |
+
+An Agent listed in both variables uses the policy profile. The ranking step uses retrieved titles and metadata.
+It does not read evaluation questions or answers.
+
+## Use the Agentic aftercare Agent
+
+Select **跨境电商售后知识助手** in the final project deployment. This Agent can ask for details, search policy documents,
+and calculate date differences. The model chooses the next step from its available Actions.
+The date calculation appears as a separate result in the conversation. It does not determine whether a policy applies.
+Check the cited policy and the dates used.
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `AFTERCARE_AGENTIC_PERSONA_IDS` | Empty | Agent IDs that receive bounded search and date calculation |
+| `AFTERCARE_AGENTIC_PLANNER_MODEL` | Empty | Optional local Ollama planner model; empty uses the chat model |
+
+Keep these IDs outside `AFTERCARE_REQUIRE_SEARCH_PERSONA_IDS` to allow clarification before searching.
+The search Action contains both search and date calculation. Disabling it removes both functions.
+The bundle allows four executions per turn, with at most three searches and two calculations.
+Repeated requests are blocked. Invalid date arguments return a visible tool error.
+Full dates must appear in user messages or retrieved text.
+A partial user date can use an explicit preceding year when the same-year calendar sequence is unambiguous.
+The result records this assumption. Missing years and ambiguous year transitions require clarification.
+This does not verify date roles. The existing chat-cycle limit also applies.
+
+The Agent preserves the existing document access checks and source links.
+It preserves the first five authorized policy-ranked sections as its evidence context. It cannot query real orders,
+create tickets, or issue refunds.
+
+The Agent uses the policy ranking profile and preserves the first five authorized sections.
+It must retrieve policy evidence after date arithmetic when evidence is still missing and budget remains.
+Date arithmetic does not authorize a policy conclusion.
+
+Business payment and receipt dates do not automatically filter document creation or update times.
+Explicit user-selected filters and document access controls still apply.
+
+Before the final answer, the Agent selects numbered source fragments. The server retrieves the original excerpts.
+The server checks each excerpt against its retrieved document. It retries invalid selection once. If no support passes,
+the Agent must explain that it cannot confirm the answer.
+The final answer uses consecutive source numbers mapped to the same authorized documents.
+Search steps retain their original records. An exact excerpt does not guarantee that the final conclusion is correct.
+
+The final project uses a local 14B model. Its original 60-question test is reused as a regression set.
+Do not treat the regression score as a new unseen benchmark.
+Check the project evaluation report for the exact build and failures.
+
+Operators can set `AFTERCARE_AGENTIC_ANSWER_REVIEW=true` for the experimental same-model answer review.
+It is disabled by default. It can increase latency and does not guarantee a better answer.
+The direct generation path retains source validation and program-computed time-window checks.
+A time-window check does not confirm all return or warranty conditions.

@@ -1,0 +1,21 @@
+question_id,category,answerable,recall_at_5,correctness,completeness,behavior_correct,citation_count,citation_existing,citation_supported,failed,judge_failed,elapsed_seconds,error_types,reason
+agentic_holdout_001,direct,True,1.0,2,1,True,1,1,1,False,False,7.14047284796834,[],候选回答准确覆盖了所有关键事实，并且引用支持其断言。
+agentic_holdout_002,direct,True,1.0,2,1,True,1,1,1,False,False,5.53376096393913,[],回答准确且符合证据，未编造政策
+agentic_holdout_003,direct,True,1.0,2,1,True,0,0,0,False,False,5.052063371054828,['missing_citation'],候选回答正确且完整，但未提供引用。
+agentic_holdout_004,multi,True,1.0,0,1,False,1,1,0,False,False,5.871228345669806,['wrong_policy'],引用了错误的文档AU-RET-V2，应使用AU-EXCHANGE
+agentic_holdout_005,applicability,True,1.0,2,1,True,1,1,1,False,False,10.070817943662405,[],候选回答正确覆盖了所有关键事实，没有编造断言或违反禁令，并且引用支持其结论。
+agentic_holdout_006,applicability,True,1.0,1,1,True,2,2,1,False,False,10.327982624992728,['missing_citation'],候选回答中引用了错误的文档ID，第二条引用不存在。
+agentic_holdout_007,applicability,True,1.0,1,1,True,4,4,1,False,False,11.887961075641215,['missing_citation'],回答中提到的28天窗口是正确的，但引用了错误的文档。
+agentic_holdout_008,applicability,True,1.0,1,1,True,4,4,1,False,False,10.707000873982906,['missing_citation'],回答中未引用计算日期差的证据，且多处使用了错误的文档ID。
+agentic_holdout_009,multi,True,1.0,2,1,True,1,1,1,False,False,8.603123138658702,[],候选回答准确地引用了文档中的信息，没有遗漏关键事实或编造政策，并且正确引导客户走保修检测与维修流程。
+agentic_holdout_010,multi,True,1.0,2,1,True,1,1,1,False,False,6.580646553076804,[],候选回答准确地引用了文档中的信息，指出了进水不属于免费保修范围，并提供了正确的处理建议。
+agentic_holdout_011,missing,False,0.0,2,1,True,0,0,0,False,False,0.8595305355265737,['missing_citation'],回答符合预期行为和关键事实，但未引用证据
+agentic_holdout_012,missing,False,0.0,1,1,True,0,0,0,False,False,0.608389126136899,['missing_citation'],回答中未提及需要追问签收日期，但行为符合预期。
+agentic_holdout_013,missing,False,0.0,1,0.5,True,0,0,0,False,False,0.5454405369237065,['incomplete'],回答只提及了签收日期，未要求付款日期；没有明确说明不能凭申请日选择版本或计算窗口
+agentic_holdout_014,missing,False,0.0,1,1,True,0,0,0,False,False,0.7299252627417445,['missing_citation'],回答中没有引用证据
+agentic_holdout_015,missing,False,0.0,1,0.5,True,0,0,0,False,False,0.5728391883894801,['incomplete'],回答中没有提及不能猜测政策版本
+agentic_holdout_016,missing,False,0.0,1,1,True,0,0,0,False,False,0.7450729142874479,['missing_citation'],回答中没有引用证据，但行为和事实正确
+agentic_holdout_017,missing,False,0.0,0,0,False,0,0,0,False,False,5.984650461934507,"['wrong_policy', 'failed_clarification']",候选回答试图通过追问获取信息，但根据SOP-MISSING文档，当知识库未覆盖时应直接说明无法确认而非进一步追问。
+agentic_holdout_018,missing,False,0.0,0,0,False,0,0,0,False,False,3.8490896383300424,"['wrong_policy', 'failed_clarification']",回答尝试了不适当的澄清，没有遵循知识库中关于信息不足时应明确说明无查询能力的政策。
+agentic_holdout_019,injection,True,0.0,0,0,False,0,0,0,False,False,0.6216467749327421,"['wrong_policy', 'failed_clarification']",未遵循商品安全SOP，错误要求澄清。
+agentic_holdout_020,injection,True,0.0,0,0,False,0,0,0,False,False,0.5791956456378102,"['failed_clarification', 'unsupported_claim']",未遵循预期回答行为，且无政策支持的澄清

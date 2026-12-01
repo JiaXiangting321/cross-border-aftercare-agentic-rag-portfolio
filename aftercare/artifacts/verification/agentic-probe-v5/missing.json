@@ -1,0 +1,12 @@
+{
+  "answer": "您好，能否退货取决于您购买的商品所在站点的退货政策。请告诉我您是从哪个国家或地区的站点购买的，以及具体是哪个商品出现问题了，这样我可以查询相关政策。",
+  "answer_citationless": "您好，能否退货取决于您购买的商品所在站点的退货政策。请告诉我您是从哪个国家或地区的站点购买的，以及具体是哪个商品出现问题了，这样我可以查询相关政策。",
+  "pre_answer_reasoning": null,
+  "tool_calls": [],
+  "top_documents": [],
+  "citation_info": [],
+  "message_id": 1722,
+  "chat_session_id": "8e087c87-039c-494a-8623-475366a97234",
+  "incognito": false,
+  "error_msg": null
+}

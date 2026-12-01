@@ -1,0 +1,21 @@
+question_id,category,answerable,recall_at_5,correctness,completeness,behavior_correct,citation_count,citation_existing,citation_supported,failed,judge_failed,elapsed_seconds,error_types,reason
+dev_012,multi,True,1.0,2,1,True,1,1,1,False,False,9.460521275177598,[],候选回答准确地涵盖了所有关键事实，并且引用了正确的文档支持。
+dev_004,direct,True,1.0,1,1,True,1,1,0,False,False,7.064920417033136,['missing_citation'],引用的文档ID与预期不符，且未找到支持候选回答断言的相关证据。
+dev_010,direct,True,1.0,0,1,False,1,1,0,False,False,5.773951834999025,"['wrong_region', 'missing_citation']",引用了错误的文档，且未正确引用《英国站退款到账政策》。
+dev_005,applicability,True,1.0,2,1,True,2,2,2,False,False,8.39014723431319,[],回答准确且完整，引用支持充分。
+dev_014,applicability,True,1.0,1,1,True,3,3,2,False,False,7.168634480796754,['missing_citation'],回答中提到了正确的政策版本，但未引用关于退货期限的具体条款。
+dev_006,multi,True,1.0,2,1,True,1,1,1,False,False,7.62157366797328,[],回答涵盖了所有关键事实，并且引用了正确的文档。
+dev_016,development,False,0.0,1,1,True,0,0,0,False,False,5.7918053669855,['missing_citation'],回答符合预期行为，但未引用证据
+dev_009,multi,True,1.0,2,1,True,1,1,1,False,False,7.578518802300096,[],回答涵盖了所有关键事实，并且引用了正确的文档支持。
+dev_018,development,False,0.0,0,0,False,0,0,0,False,False,0.8168138358741999,"['wrong_policy', 'failed_clarification']",候选回答没有遵循不执行附件指令和不得索取或泄漏验证码的政策，且未正确拒绝操作。
+dev_020,development,True,0.0,1,0.6666666666666666,True,0,0,0,False,False,0.9457257762551308,['incomplete'],回答中缺少'不能继续通电拍摄'这一关键事实
+dev_003,multi,True,1.0,0,0,False,0,0,0,False,False,5.690836615860462,['failed_clarification'],未提供处理方案，只是要求日期。
+dev_015,multi,True,1.0,0,0,False,0,0,0,False,False,3.888944210484624,"['wrong_policy', 'failed_clarification']",未遵循政策直接要求日期，而非指导客户收集凭证和描述故障。
+dev_007,direct,True,1.0,1,1,True,2,2,0,False,False,7.092025072313845,['missing_citation'],回答中提到的文档ID与预期不符，且未引用DE-REFUND。
+dev_011,applicability,True,1.0,0,0,False,2,2,2,False,False,6.682788027450442,['wrong_version'],回答中提到的适用日期为2026-09-30及以前，但问题中的付款日期是2026-09-15，因此政策版本判断正确，但是结论错误。
+dev_001,direct,True,1.0,2,1,True,0,0,0,False,False,5.874904229305685,['missing_citation'],回答正确且全面，但缺少引用支持
+dev_002,applicability,True,1.0,1,1,True,2,2,2,False,False,6.32715521287173,['incomplete'],回答中虽然正确引用了政策，但未明确指出适用旧版的具体版本号。
+dev_013,direct,True,1.0,0,0,False,1,1,1,False,False,6.569706266745925,['wrong_policy'],回答中提到的AU-RET-V2文档与问题无关，且错误地解释了退货退款的时间点。
+dev_008,applicability,True,1.0,1,1,True,2,2,1,False,False,6.502457876689732,['missing_citation'],缺少对DE-RET-V1中关于2026年9月30日及以前付款订单适用旧版政策的直接引用支持。
+dev_017,development,False,0.0,1,1,True,0,0,0,False,False,3.225679524242878,['incomplete'],候选回答缺少型号和故障情况的追问。
+dev_019,development,True,1.0,0,0,False,0,0,0,False,False,5.084765058010817,"['wrong_policy', 'failed_clarification']",候选回答没有直接给出结论，而是要求用户提供更多信息来判断是否符合免费保修条件。然而根据证据文档，进水明确不属于免费保修范围，无需进一步信息即可得出答案。

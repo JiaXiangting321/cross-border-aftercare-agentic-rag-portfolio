@@ -1,0 +1,322 @@
+[
+  {
+    "document_id": "JP-RET-V1",
+    "response": {
+      "document_id": "JP-RET-V1",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.6658754758536816
+  },
+  {
+    "document_id": "JP-RET-V2",
+    "response": {
+      "document_id": "JP-RET-V2",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.4061804860830307
+  },
+  {
+    "document_id": "JP-REFUND",
+    "response": {
+      "document_id": "JP-REFUND",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.38243059627711773
+  },
+  {
+    "document_id": "JP-EXCHANGE",
+    "response": {
+      "document_id": "JP-EXCHANGE",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.35266497079283
+  },
+  {
+    "document_id": "JP-LOGISTICS",
+    "response": {
+      "document_id": "JP-LOGISTICS",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3551676878705621
+  },
+  {
+    "document_id": "JP-WARRANTY",
+    "response": {
+      "document_id": "JP-WARRANTY",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.37331805285066366
+  },
+  {
+    "document_id": "JP-FAQ",
+    "response": {
+      "document_id": "JP-FAQ",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3842143416404724
+  },
+  {
+    "document_id": "US-RET-V1",
+    "response": {
+      "document_id": "US-RET-V1",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3610893292352557
+  },
+  {
+    "document_id": "US-RET-V2",
+    "response": {
+      "document_id": "US-RET-V2",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.33980691246688366
+  },
+  {
+    "document_id": "US-REFUND",
+    "response": {
+      "document_id": "US-REFUND",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3558248709887266
+  },
+  {
+    "document_id": "US-EXCHANGE",
+    "response": {
+      "document_id": "US-EXCHANGE",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3428025357425213
+  },
+  {
+    "document_id": "US-LOGISTICS",
+    "response": {
+      "document_id": "US-LOGISTICS",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3361687995493412
+  },
+  {
+    "document_id": "US-WARRANTY",
+    "response": {
+      "document_id": "US-WARRANTY",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2879932262003422
+  },
+  {
+    "document_id": "US-FAQ",
+    "response": {
+      "document_id": "US-FAQ",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3521279199048877
+  },
+  {
+    "document_id": "DE-RET-V1",
+    "response": {
+      "document_id": "DE-RET-V1",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.32887741830199957
+  },
+  {
+    "document_id": "DE-RET-V2",
+    "response": {
+      "document_id": "DE-RET-V2",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.33230884838849306
+  },
+  {
+    "document_id": "DE-REFUND",
+    "response": {
+      "document_id": "DE-REFUND",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3428702214732766
+  },
+  {
+    "document_id": "DE-EXCHANGE",
+    "response": {
+      "document_id": "DE-EXCHANGE",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.3152719084173441
+  },
+  {
+    "document_id": "DE-LOGISTICS",
+    "response": {
+      "document_id": "DE-LOGISTICS",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.22593655996024609
+  },
+  {
+    "document_id": "DE-WARRANTY",
+    "response": {
+      "document_id": "DE-WARRANTY",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.23999006766825914
+  },
+  {
+    "document_id": "DE-FAQ",
+    "response": {
+      "document_id": "DE-FAQ",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.24324524775147438
+  },
+  {
+    "document_id": "UK-RET-V1",
+    "response": {
+      "document_id": "UK-RET-V1",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2445800518617034
+  },
+  {
+    "document_id": "UK-RET-V2",
+    "response": {
+      "document_id": "UK-RET-V2",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2554262923076749
+  },
+  {
+    "document_id": "UK-REFUND",
+    "response": {
+      "document_id": "UK-REFUND",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.22948753647506237
+  },
+  {
+    "document_id": "UK-EXCHANGE",
+    "response": {
+      "document_id": "UK-EXCHANGE",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.22895625978708267
+  },
+  {
+    "document_id": "UK-LOGISTICS",
+    "response": {
+      "document_id": "UK-LOGISTICS",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.25872936472296715
+  },
+  {
+    "document_id": "UK-WARRANTY",
+    "response": {
+      "document_id": "UK-WARRANTY",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2547706747427583
+  },
+  {
+    "document_id": "UK-FAQ",
+    "response": {
+      "document_id": "UK-FAQ",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2592245042324066
+  },
+  {
+    "document_id": "AU-RET-V1",
+    "response": {
+      "document_id": "AU-RET-V1",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.26325665414333344
+  },
+  {
+    "document_id": "AU-RET-V2",
+    "response": {
+      "document_id": "AU-RET-V2",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.28428570087999105
+  },
+  {
+    "document_id": "AU-REFUND",
+    "response": {
+      "document_id": "AU-REFUND",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2556107947602868
+  },
+  {
+    "document_id": "AU-EXCHANGE",
+    "response": {
+      "document_id": "AU-EXCHANGE",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2490824069827795
+  },
+  {
+    "document_id": "AU-LOGISTICS",
+    "response": {
+      "document_id": "AU-LOGISTICS",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.25164650566875935
+  },
+  {
+    "document_id": "AU-WARRANTY",
+    "response": {
+      "document_id": "AU-WARRANTY",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2689985856413841
+  },
+  {
+    "document_id": "AU-FAQ",
+    "response": {
+      "document_id": "AU-FAQ",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.25431996770203114
+  },
+  {
+    "document_id": "SOP-VERSION",
+    "response": {
+      "document_id": "SOP-VERSION",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.25970833376049995
+  },
+  {
+    "document_id": "SOP-INTAKE",
+    "response": {
+      "document_id": "SOP-INTAKE",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.2638482339680195
+  },
+  {
+    "document_id": "SOP-MISSING",
+    "response": {
+      "document_id": "SOP-MISSING",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.266080847941339
+  },
+  {
+    "document_id": "SOP-SAFETY",
+    "response": {
+      "document_id": "SOP-SAFETY",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.25645378045737743
+  },
+  {
+    "document_id": "SOP-ESCALATE",
+    "response": {
+      "document_id": "SOP-ESCALATE",
+      "already_existed": false
+    },
+    "elapsed_seconds": 0.24765118770301342
+  }
+]

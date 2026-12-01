@@ -1,0 +1,202 @@
+[
+  {
+    "document_id": "AU-RET-V1",
+    "semantic_id": "AU-RET-V1 · 澳大利亚站旧版退货政策",
+    "link": ""
+  },
+  {
+    "document_id": "US-REFUND",
+    "semantic_id": "US-REFUND · 美国站退款到账政策",
+    "link": ""
+  },
+  {
+    "document_id": "AU-EXCHANGE",
+    "semantic_id": "AU-EXCHANGE · 澳大利亚站质量问题换货政策",
+    "link": ""
+  },
+  {
+    "document_id": "AU-REFUND",
+    "semantic_id": "AU-REFUND · 澳大利亚站退款到账政策",
+    "link": ""
+  },
+  {
+    "document_id": "DE-LOGISTICS",
+    "semantic_id": "DE-LOGISTICS · 德国站物流停滞和丢件处理",
+    "link": ""
+  },
+  {
+    "document_id": "UK-FAQ",
+    "semantic_id": "UK-FAQ · 英国站台灯FAQ与渠道区分",
+    "link": ""
+  },
+  {
+    "document_id": "AU-WARRANTY",
+    "semantic_id": "AU-WARRANTY · 澳大利亚站商品保修与超期退货",
+    "link": ""
+  },
+  {
+    "document_id": "AU-RET-V2",
+    "semantic_id": "AU-RET-V2 · 澳大利亚站新版退货与质量问题政策",
+    "link": ""
+  },
+  {
+    "document_id": "US-EXCHANGE",
+    "semantic_id": "US-EXCHANGE · 美国站质量问题换货政策",
+    "link": ""
+  },
+  {
+    "document_id": "DE-WARRANTY",
+    "semantic_id": "DE-WARRANTY · 德国站商品保修与超期退货",
+    "link": ""
+  },
+  {
+    "document_id": "AU-FAQ",
+    "semantic_id": "AU-FAQ · 澳大利亚站台灯FAQ与渠道区分",
+    "link": ""
+  },
+  {
+    "document_id": "SOP-VERSION",
+    "semantic_id": "SOP-VERSION · 政策地区、版本及日期判定SOP",
+    "link": ""
+  },
+  {
+    "document_id": "SOP-INTAKE",
+    "semantic_id": "SOP-INTAKE · 客服受理与证据收集SOP",
+    "link": ""
+  },
+  {
+    "document_id": "JP-WARRANTY",
+    "semantic_id": "JP-WARRANTY · 日本站商品保修与超期退货",
+    "link": ""
+  },
+  {
+    "document_id": "US-RET-V2",
+    "semantic_id": "US-RET-V2 · 美国站新版退货与质量问题政策",
+    "link": ""
+  },
+  {
+    "document_id": "UK-RET-V1",
+    "semantic_id": "UK-RET-V1 · 英国站旧版退货政策",
+    "link": ""
+  },
+  {
+    "document_id": "JP-FAQ",
+    "semantic_id": "JP-FAQ · 日本站台灯FAQ与渠道区分",
+    "link": ""
+  },
+  {
+    "document_id": "DE-FAQ",
+    "semantic_id": "DE-FAQ · 德国站台灯FAQ与渠道区分",
+    "link": ""
+  },
+  {
+    "document_id": "US-RET-V1",
+    "semantic_id": "US-RET-V1 · 美国站旧版退货政策",
+    "link": ""
+  },
+  {
+    "document_id": "JP-LOGISTICS",
+    "semantic_id": "JP-LOGISTICS · 日本站物流停滞和丢件处理",
+    "link": ""
+  },
+  {
+    "document_id": "JP-EXCHANGE",
+    "semantic_id": "JP-EXCHANGE · 日本站质量问题换货政策",
+    "link": ""
+  },
+  {
+    "document_id": "JP-RET-V2",
+    "semantic_id": "JP-RET-V2 · 日本站新版退货与质量问题政策",
+    "link": ""
+  },
+  {
+    "document_id": "DE-RET-V2",
+    "semantic_id": "DE-RET-V2 · 德国站新版退货与质量问题政策",
+    "link": ""
+  },
+  {
+    "document_id": "DE-EXCHANGE",
+    "semantic_id": "DE-EXCHANGE · 德国站质量问题换货政策",
+    "link": ""
+  },
+  {
+    "document_id": "UK-WARRANTY",
+    "semantic_id": "UK-WARRANTY · 英国站商品保修与超期退货",
+    "link": ""
+  },
+  {
+    "document_id": "UK-LOGISTICS",
+    "semantic_id": "UK-LOGISTICS · 英国站物流停滞和丢件处理",
+    "link": ""
+  },
+  {
+    "document_id": "US-LOGISTICS",
+    "semantic_id": "US-LOGISTICS · 美国站物流停滞和丢件处理",
+    "link": ""
+  },
+  {
+    "document_id": "US-FAQ",
+    "semantic_id": "US-FAQ · 美国站台灯FAQ与渠道区分",
+    "link": ""
+  },
+  {
+    "document_id": "DE-RET-V1",
+    "semantic_id": "DE-RET-V1 · 德国站旧版退货政策",
+    "link": ""
+  },
+  {
+    "document_id": "UK-RET-V2",
+    "semantic_id": "UK-RET-V2 · 英国站新版退货与质量问题政策",
+    "link": ""
+  },
+  {
+    "document_id": "US-WARRANTY",
+    "semantic_id": "US-WARRANTY · 美国站商品保修与超期退货",
+    "link": ""
+  },
+  {
+    "document_id": "UK-REFUND",
+    "semantic_id": "UK-REFUND · 英国站退款到账政策",
+    "link": ""
+  },
+  {
+    "document_id": "UK-EXCHANGE",
+    "semantic_id": "UK-EXCHANGE · 英国站质量问题换货政策",
+    "link": ""
+  },
+  {
+    "document_id": "JP-REFUND",
+    "semantic_id": "JP-REFUND · 日本站退款到账政策",
+    "link": ""
+  },
+  {
+    "document_id": "JP-RET-V1",
+    "semantic_id": "JP-RET-V1 · 日本站旧版退货政策",
+    "link": ""
+  },
+  {
+    "document_id": "DE-REFUND",
+    "semantic_id": "DE-REFUND · 德国站退款到账政策",
+    "link": ""
+  },
+  {
+    "document_id": "AU-LOGISTICS",
+    "semantic_id": "AU-LOGISTICS · 澳大利亚站物流停滞和丢件处理",
+    "link": ""
+  },
+  {
+    "document_id": "SOP-MISSING",
+    "semantic_id": "SOP-MISSING · 信息不足与知识库无答案SOP",
+    "link": ""
+  },
+  {
+    "document_id": "SOP-SAFETY",
+    "semantic_id": "SOP-SAFETY · 不可信资料和商品安全SOP",
+    "link": ""
+  },
+  {
+    "document_id": "SOP-ESCALATE",
+    "semantic_id": "SOP-ESCALATE · 客服主管升级与冲突处理SOP",
+    "link": ""
+  }
+]

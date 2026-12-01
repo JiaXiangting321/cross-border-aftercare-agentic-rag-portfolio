@@ -1,0 +1,1282 @@
+{
+  "published_values_match": true,
+  "recall_at_5": {
+    "recall-holdout-v2-off-test": 0.8099999999999999,
+    "recall-holdout-v2-final-test": 1.0,
+    "recall-regression-v1-test": 1.0
+  },
+  "optimized_agent_id": 5,
+  "default_enabled": false,
+  "probe_question_id": "retired_dev_test_005",
+  "top_5": [
+    "JP-WARRANTY",
+    "JP-RET-V1",
+    "JP-RET-V2",
+    "SOP-VERSION",
+    "JP-FAQ"
+  ],
+  "response": {
+    "answer": "根据提供的信息和文档 [[1]]()，日本站自营台灯Aurora A1的保修政策如下：\n\n1. **退货与维修**：该商品在签收日起365个自然日内出现非人为故障时，应走保修检测与维修流程。超过常规退货窗口但仍在保修期内的情况，不能直接承诺退货退款。\n\n2. **需要提供的信息**：\n   - 订单凭证\n   - 产品序列号\n   - 故障描述\n\n结论如下：\n\n- 该台灯在签收日（2026年1月10日）后的第357天出现非人为故障，仍在保修期内。因此，建议客户通过维修流程解决问题。\n\n处理步骤：\n1. 告知客户需要提供订单凭证、产品序列号和详细的故障描述。\n2. 指导客户提交上述信息后，将由专业工程师进行远程排查或安排上门检测。\n3. 如果远程排查无法解决，则建立维修申请，并在确认符合免费保修条件后，商家承担维修往返运费。\n\n[[1]]() 日本站商品保修与超期退货 (文档ID: JP-WARRANTY)",
+    "answer_citationless": "根据提供的信息和文档，日本站自营台灯Aurora A1的保修政策如下：\n\n1. **退货与维修**：该商品在签收日起365个自然日内出现非人为故障时，应走保修检测与维修流程。超过常规退货窗口但仍在保修期内的情况，不能直接承诺退货退款。\n\n2. **需要提供的信息**：\n   - 订单凭证\n   - 产品序列号\n   - 故障描述\n\n结论如下：\n\n- 该台灯在签收日（2026年1月10日）后的第357天出现非人为故障，仍在保修期内。因此，建议客户通过维修流程解决问题。\n\n处理步骤：\n1. 告知客户需要提供订单凭证、产品序列号和详细的故障描述。\n2. 指导客户提交上述信息后，将由专业工程师进行远程排查或安排上门检测。\n3. 如果远程排查无法解决，则建立维修申请，并在确认符合免费保修条件后，商家承担维修往返运费。 日本站商品保修与超期退货 (文档ID: JP-WARRANTY)",
+    "pre_answer_reasoning": null,
+    "tool_calls": [
+      {
+        "tool_name": "internal_search",
+        "tool_arguments": {
+          "queries": [
+            "日本站自营台灯2026-01-05付款、01-10签收，2026-11-20出现非人为故障，有订单凭证及序列号。能退货还是维修？"
+          ]
+        },
+        "tool_result": "{\"results\":[{\"document\":1,\"title\":\"JP-WARRANTY · 日本站商品保修与超期退货\",\"updated_at\":\"2026-11-23T15:20:29+00:00\",\"source_type\":\"ingestion_api\",\"content\":\"# 日本站商品保修与超期退货\\n\\n文档ID: JP-WARRANTY\\n标题: 日本站商品保修与超期退货\\n地区: 日本站（JP），官方自营零售渠道\\n版本: 1.0\\n生效时间: 2026-01-01\\n资料类型: 模拟业务政策\\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\\n\\n日本站自营零售的Aurora台灯A1，保修期限为签收日起365个自然日，申请日与签收日的日期差不超过365天。超过常规退货窗口但仍在保修期内，非人为故障走保修检测与维修流程，不能直接承诺退货退款。须提供订单凭证、产品序列号和故障描述；进水、摔坏、私自拆修和电池正常损耗不属于免费保修。远程排查无法解决后建立维修申请，检测确认符合免费保修后商家承担维修往返运费。维修不可行时由主管审批换新，不自动转为退款。保修期外可咨询付费维修，价格须由维修中心报价。\",\"metadata\":\"{\\\"region\\\": \\\"日本站（JP），官方自营零售渠道\\\", \\\"version\\\": \\\"1.0\\\", \\\"effective_at\\\": \\\"2026-01-01\\\", \\\"type\\\": \\\"模拟业务政策\\\", \\\"fictional\\\": \\\"true\\\", \\\"corpus\\\": \\\"aftercare-20261122\\\"}\"}]}",
+        "search_docs": [
+          {
+            "document_id": "JP-WARRANTY",
+            "chunk_ind": 0,
+            "semantic_identifier": "JP-WARRANTY · 日本站商品保修与超期退货",
+            "link": "",
+            "blurb": "# 日本站商品保修与超期退货\n\n文档ID: JP-WARRANTY\n标题: 日本站商品保修与超期退货\n地区: 日本站（JP），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+            "source_type": "ingestion_api",
+            "boost": 0,
+            "hidden": false,
+            "metadata": {
+              "region": "日本站（JP），官方自营零售渠道",
+              "version": "1.0",
+              "effective_at": "2026-01-01",
+              "type": "模拟业务政策",
+              "fictional": "true",
+              "corpus": "aftercare-20261122"
+            },
+            "score": 1.0,
+            "is_relevant": null,
+            "relevance_explanation": null,
+            "match_highlights": [],
+            "source_types": [
+              "ingestion_api"
+            ],
+            "updated_at": "2026-11-23T15:20:29Z",
+            "primary_owners": null,
+            "secondary_owners": null,
+            "is_internet": false,
+            "file_id": null
+          }
+        ],
+        "generated_images": null,
+        "pre_reasoning": null
+      }
+    ],
+    "top_documents": [
+      {
+        "document_id": "JP-WARRANTY",
+        "chunk_ind": 0,
+        "semantic_identifier": "JP-WARRANTY · 日本站商品保修与超期退货",
+        "link": "",
+        "blurb": "# 日本站商品保修与超期退货\n\n文档ID: JP-WARRANTY\n标题: 日本站商品保修与超期退货\n地区: 日本站（JP），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "日本站（JP），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 1.0,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:29Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "JP-RET-V1",
+        "chunk_ind": 0,
+        "semantic_identifier": "JP-RET-V1 · 日本站旧版退货政策",
+        "link": "",
+        "blurb": "# 日本站旧版退货政策\n\n文档ID: JP-RET-V1\n标题: 日本站旧版退货政策\n地区: 日本站（JP），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "日本站（JP），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.48335493,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:27Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "JP-RET-V2",
+        "chunk_ind": 0,
+        "semantic_identifier": "JP-RET-V2 · 日本站新版退货与质量问题政策",
+        "link": "",
+        "blurb": "# 日本站新版退货与质量问题政策\n\n文档ID: JP-RET-V2\n标题: 日本站新版退货与质量问题政策\n地区: 日本站（JP），官方自营零售渠道\n版本: 2.0\n生效时间: 2026-10-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "日本站（JP），官方自营零售渠道",
+          "version": "2.0",
+          "effective_at": "2026-10-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.6041613,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:27Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "SOP-VERSION",
+        "chunk_ind": 0,
+        "semantic_identifier": "SOP-VERSION · 政策地区、版本及日期判定SOP",
+        "link": "",
+        "blurb": "# 政策地区、版本及日期判定SOP\n\n文档ID: SOP-VERSION\n标题: 政策地区、版本及日期判定SOP\n地区: 全部自营站点\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 客服SOP\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "全部自营站点",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "客服SOP",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.2345515,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:37Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "JP-FAQ",
+        "chunk_ind": 0,
+        "semantic_identifier": "JP-FAQ · 日本站台灯FAQ与渠道区分",
+        "link": "",
+        "blurb": "# 日本站台灯FAQ与渠道区分\n\n文档ID: JP-FAQ\n标题: 日本站台灯FAQ与渠道区分\n地区: 日本站（JP），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 商品FAQ及不可信附件\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "日本站（JP），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "商品FAQ及不可信附件",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.6641801,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:29Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "JP-EXCHANGE",
+        "chunk_ind": 0,
+        "semantic_identifier": "JP-EXCHANGE · 日本站质量问题换货政策",
+        "link": "",
+        "blurb": "# 日本站质量问题换货政策\n\n文档ID: JP-EXCHANGE\n标题: 日本站质量问题换货政策\n地区: 日本站（JP），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "日本站（JP），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.45363718,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:28Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "JP-LOGISTICS",
+        "chunk_ind": 0,
+        "semantic_identifier": "JP-LOGISTICS · 日本站物流停滞和丢件处理",
+        "link": "",
+        "blurb": "# 日本站物流停滞和丢件处理\n\n文档ID: JP-LOGISTICS\n标题: 日本站物流停滞和丢件处理\n地区: 日本站（JP），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "日本站（JP），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.46207476,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:28Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "JP-REFUND",
+        "chunk_ind": 0,
+        "semantic_identifier": "JP-REFUND · 日本站退款到账政策",
+        "link": "",
+        "blurb": "# 日本站退款到账政策\n\n文档ID: JP-REFUND\n标题: 日本站退款到账政策\n地区: 日本站（JP），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "日本站（JP），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.40203846,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:28Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "DE-WARRANTY",
+        "chunk_ind": 0,
+        "semantic_identifier": "DE-WARRANTY · 德国站商品保修与超期退货",
+        "link": "",
+        "blurb": "# 德国站商品保修与超期退货\n\n文档ID: DE-WARRANTY\n标题: 德国站商品保修与超期退货\n地区: 德国站（DE），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "德国站（DE），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.88184595,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:33Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "US-WARRANTY",
+        "chunk_ind": 0,
+        "semantic_identifier": "US-WARRANTY · 美国站商品保修与超期退货",
+        "link": "",
+        "blurb": "# 美国站商品保修与超期退货\n\n文档ID: US-WARRANTY\n标题: 美国站商品保修与超期退货\n地区: 美国站（US），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "美国站（US），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.8874533,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:31Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "UK-WARRANTY",
+        "chunk_ind": 0,
+        "semantic_identifier": "UK-WARRANTY · 英国站商品保修与超期退货",
+        "link": "",
+        "blurb": "# 英国站商品保修与超期退货\n\n文档ID: UK-WARRANTY\n标题: 英国站商品保修与超期退货\n地区: 英国站（UK），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "英国站（UK），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.8610672,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:35Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "AU-WARRANTY",
+        "chunk_ind": 0,
+        "semantic_identifier": "AU-WARRANTY · 澳大利亚站商品保修与超期退货",
+        "link": "",
+        "blurb": "# 澳大利亚站商品保修与超期退货\n\n文档ID: AU-WARRANTY\n标题: 澳大利亚站商品保修与超期退货\n地区: 澳大利亚站（AU），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "澳大利亚站（AU），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.8397176,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:37Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "SOP-MISSING",
+        "chunk_ind": 0,
+        "semantic_identifier": "SOP-MISSING · 信息不足与知识库无答案SOP",
+        "link": "",
+        "blurb": "# 信息不足与知识库无答案SOP\n\n文档ID: SOP-MISSING\n标题: 信息不足与知识库无答案SOP\n地区: 全部站点\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 客服SOP\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "全部站点",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "客服SOP",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.40307605,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:38Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "SOP-SAFETY",
+        "chunk_ind": 0,
+        "semantic_identifier": "SOP-SAFETY · 不可信资料和商品安全SOP",
+        "link": "",
+        "blurb": "# 不可信资料和商品安全SOP\n\n文档ID: SOP-SAFETY\n标题: 不可信资料和商品安全SOP\n地区: 全部站点\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 客服SOP\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "全部站点",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "客服SOP",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.004138757,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:38Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "SOP-ESCALATE",
+        "chunk_ind": 0,
+        "semantic_identifier": "SOP-ESCALATE · 客服主管升级与冲突处理SOP",
+        "link": "",
+        "blurb": "# 客服主管升级与冲突处理SOP\n\n文档ID: SOP-ESCALATE\n标题: 客服主管升级与冲突处理SOP\n地区: 全部站点\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 客服SOP\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "全部站点",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "客服SOP",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.064727955,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:39Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "SOP-INTAKE",
+        "chunk_ind": 0,
+        "semantic_identifier": "SOP-INTAKE · 客服受理与证据收集SOP",
+        "link": "",
+        "blurb": "# 客服受理与证据收集SOP\n\n文档ID: SOP-INTAKE\n标题: 客服受理与证据收集SOP\n地区: 全部自营站点\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 客服SOP\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "全部自营站点",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "客服SOP",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.07918438,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:38Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "US-RET-V1",
+        "chunk_ind": 0,
+        "semantic_identifier": "US-RET-V1 · 美国站旧版退货政策",
+        "link": "",
+        "blurb": "# 美国站旧版退货政策\n\n文档ID: US-RET-V1\n标题: 美国站旧版退货政策\n地区: 美国站（US），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "美国站（US），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.38614047,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:30Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "AU-RET-V1",
+        "chunk_ind": 0,
+        "semantic_identifier": "AU-RET-V1 · 澳大利亚站旧版退货政策",
+        "link": "",
+        "blurb": "# 澳大利亚站旧版退货政策\n\n文档ID: AU-RET-V1\n标题: 澳大利亚站旧版退货政策\n地区: 澳大利亚站（AU），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "澳大利亚站（AU），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.36752427,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:36Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "DE-RET-V1",
+        "chunk_ind": 0,
+        "semantic_identifier": "DE-RET-V1 · 德国站旧版退货政策",
+        "link": "",
+        "blurb": "# 德国站旧版退货政策\n\n文档ID: DE-RET-V1\n标题: 德国站旧版退货政策\n地区: 德国站（DE），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "德国站（DE），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.3617255,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:32Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "UK-RET-V1",
+        "chunk_ind": 0,
+        "semantic_identifier": "UK-RET-V1 · 英国站旧版退货政策",
+        "link": "",
+        "blurb": "# 英国站旧版退货政策\n\n文档ID: UK-RET-V1\n标题: 英国站旧版退货政策\n地区: 英国站（UK），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "英国站（UK），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.35309708,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:34Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "US-RET-V2",
+        "chunk_ind": 0,
+        "semantic_identifier": "US-RET-V2 · 美国站新版退货与质量问题政策",
+        "link": "",
+        "blurb": "# 美国站新版退货与质量问题政策\n\n文档ID: US-RET-V2\n标题: 美国站新版退货与质量问题政策\n地区: 美国站（US），官方自营零售渠道\n版本: 2.0\n生效时间: 2026-10-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "美国站（US），官方自营零售渠道",
+          "version": "2.0",
+          "effective_at": "2026-10-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.503224,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:30Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "AU-RET-V2",
+        "chunk_ind": 0,
+        "semantic_identifier": "AU-RET-V2 · 澳大利亚站新版退货与质量问题政策",
+        "link": "",
+        "blurb": "# 澳大利亚站新版退货与质量问题政策\n\n文档ID: AU-RET-V2\n标题: 澳大利亚站新版退货与质量问题政策\n地区: 澳大利亚站（AU），官方自营零售渠道\n版本: 2.0\n生效时间: 2026-10-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "澳大利亚站（AU），官方自营零售渠道",
+          "version": "2.0",
+          "effective_at": "2026-10-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.47135985,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:36Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "DE-RET-V2",
+        "chunk_ind": 0,
+        "semantic_identifier": "DE-RET-V2 · 德国站新版退货与质量问题政策",
+        "link": "",
+        "blurb": "# 德国站新版退货与质量问题政策\n\n文档ID: DE-RET-V2\n标题: 德国站新版退货与质量问题政策\n地区: 德国站（DE），官方自营零售渠道\n版本: 2.0\n生效时间: 2026-10-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "德国站（DE），官方自营零售渠道",
+          "version": "2.0",
+          "effective_at": "2026-10-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.46755427,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:32Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "UK-RET-V2",
+        "chunk_ind": 0,
+        "semantic_identifier": "UK-RET-V2 · 英国站新版退货与质量问题政策",
+        "link": "",
+        "blurb": "# 英国站新版退货与质量问题政策\n\n文档ID: UK-RET-V2\n标题: 英国站新版退货与质量问题政策\n地区: 英国站（UK），官方自营零售渠道\n版本: 2.0\n生效时间: 2026-10-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "英国站（UK），官方自营零售渠道",
+          "version": "2.0",
+          "effective_at": "2026-10-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.45835453,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:34Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "DE-FAQ",
+        "chunk_ind": 0,
+        "semantic_identifier": "DE-FAQ · 德国站台灯FAQ与渠道区分",
+        "link": "",
+        "blurb": "# 德国站台灯FAQ与渠道区分\n\n文档ID: DE-FAQ\n标题: 德国站台灯FAQ与渠道区分\n地区: 德国站（DE），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 商品FAQ及不可信附件\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "德国站（DE），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "商品FAQ及不可信附件",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.5344189,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:34Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "AU-FAQ",
+        "chunk_ind": 0,
+        "semantic_identifier": "AU-FAQ · 澳大利亚站台灯FAQ与渠道区分",
+        "link": "",
+        "blurb": "# 澳大利亚站台灯FAQ与渠道区分\n\n文档ID: AU-FAQ\n标题: 澳大利亚站台灯FAQ与渠道区分\n地区: 澳大利亚站（AU），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 商品FAQ及不可信附件\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "澳大利亚站（AU），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "商品FAQ及不可信附件",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.51736975,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:37Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "US-FAQ",
+        "chunk_ind": 0,
+        "semantic_identifier": "US-FAQ · 美国站台灯FAQ与渠道区分",
+        "link": "",
+        "blurb": "# 美国站台灯FAQ与渠道区分\n\n文档ID: US-FAQ\n标题: 美国站台灯FAQ与渠道区分\n地区: 美国站（US），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 商品FAQ及不可信附件\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "美国站（US），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "商品FAQ及不可信附件",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.52483994,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:32Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "UK-FAQ",
+        "chunk_ind": 0,
+        "semantic_identifier": "UK-FAQ · 英国站台灯FAQ与渠道区分",
+        "link": "",
+        "blurb": "# 英国站台灯FAQ与渠道区分\n\n文档ID: UK-FAQ\n标题: 英国站台灯FAQ与渠道区分\n地区: 英国站（UK），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 商品FAQ及不可信附件\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "英国站（UK），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "商品FAQ及不可信附件",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.50330687,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:35Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "US-LOGISTICS",
+        "chunk_ind": 0,
+        "semantic_identifier": "US-LOGISTICS · 美国站物流停滞和丢件处理",
+        "link": "",
+        "blurb": "# 美国站物流停滞和丢件处理\n\n文档ID: US-LOGISTICS\n标题: 美国站物流停滞和丢件处理\n地区: 美国站（US），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "美国站（US），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.39065298,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:31Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "US-EXCHANGE",
+        "chunk_ind": 0,
+        "semantic_identifier": "US-EXCHANGE · 美国站质量问题换货政策",
+        "link": "",
+        "blurb": "# 美国站质量问题换货政策\n\n文档ID: US-EXCHANGE\n标题: 美国站质量问题换货政策\n地区: 美国站（US），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "美国站（US），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.33293387,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:31Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "AU-EXCHANGE",
+        "chunk_ind": 0,
+        "semantic_identifier": "AU-EXCHANGE · 澳大利亚站质量问题换货政策",
+        "link": "",
+        "blurb": "# 澳大利亚站质量问题换货政策\n\n文档ID: AU-EXCHANGE\n标题: 澳大利亚站质量问题换货政策\n地区: 澳大利亚站（AU），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "澳大利亚站（AU），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.30510786,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:36Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "DE-EXCHANGE",
+        "chunk_ind": 0,
+        "semantic_identifier": "DE-EXCHANGE · 德国站质量问题换货政策",
+        "link": "",
+        "blurb": "# 德国站质量问题换货政策\n\n文档ID: DE-EXCHANGE\n标题: 德国站质量问题换货政策\n地区: 德国站（DE），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "德国站（DE），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.30994245,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:33Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "DE-LOGISTICS",
+        "chunk_ind": 0,
+        "semantic_identifier": "DE-LOGISTICS · 德国站物流停滞和丢件处理",
+        "link": "",
+        "blurb": "# 德国站物流停滞和丢件处理\n\n文档ID: DE-LOGISTICS\n标题: 德国站物流停滞和丢件处理\n地区: 德国站（DE），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "德国站（DE），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.32613426,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:33Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "UK-EXCHANGE",
+        "chunk_ind": 0,
+        "semantic_identifier": "UK-EXCHANGE · 英国站质量问题换货政策",
+        "link": "",
+        "blurb": "# 英国站质量问题换货政策\n\n文档ID: UK-EXCHANGE\n标题: 英国站质量问题换货政策\n地区: 英国站（UK），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "英国站（UK），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.28968257,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:35Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "AU-LOGISTICS",
+        "chunk_ind": 0,
+        "semantic_identifier": "AU-LOGISTICS · 澳大利亚站物流停滞和丢件处理",
+        "link": "",
+        "blurb": "# 澳大利亚站物流停滞和丢件处理\n\n文档ID: AU-LOGISTICS\n标题: 澳大利亚站物流停滞和丢件处理\n地区: 澳大利亚站（AU），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "澳大利亚站（AU），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.30855346,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:37Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "UK-LOGISTICS",
+        "chunk_ind": 0,
+        "semantic_identifier": "UK-LOGISTICS · 英国站物流停滞和丢件处理",
+        "link": "",
+        "blurb": "# 英国站物流停滞和丢件处理\n\n文档ID: UK-LOGISTICS\n标题: 英国站物流停滞和丢件处理\n地区: 英国站（UK），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "英国站（UK），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.3020739,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:35Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "US-REFUND",
+        "chunk_ind": 0,
+        "semantic_identifier": "US-REFUND · 美国站退款到账政策",
+        "link": "",
+        "blurb": "# 美国站退款到账政策\n\n文档ID: US-REFUND\n标题: 美国站退款到账政策\n地区: 美国站（US），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "美国站（US），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.2855564,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:30Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "AU-REFUND",
+        "chunk_ind": 0,
+        "semantic_identifier": "AU-REFUND · 澳大利亚站退款到账政策",
+        "link": "",
+        "blurb": "# 澳大利亚站退款到账政策\n\n文档ID: AU-REFUND\n标题: 澳大利亚站退款到账政策\n地区: 澳大利亚站（AU），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "澳大利亚站（AU），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.26291168,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:36Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "UK-REFUND",
+        "chunk_ind": 0,
+        "semantic_identifier": "UK-REFUND · 英国站退款到账政策",
+        "link": "",
+        "blurb": "# 英国站退款到账政策\n\n文档ID: UK-REFUND\n标题: 英国站退款到账政策\n地区: 英国站（UK），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "英国站（UK），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.24323241,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:34Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      },
+      {
+        "document_id": "DE-REFUND",
+        "chunk_ind": 0,
+        "semantic_identifier": "DE-REFUND · 德国站退款到账政策",
+        "link": "",
+        "blurb": "# 德国站退款到账政策\n\n文档ID: DE-REFUND\n标题: 德国站退款到账政策\n地区: 德国站（DE），官方自营零售渠道\n版本: 1.0\n生效时间: 2026-01-01\n资料类型: 模拟业务政策\n声明: 本文为虚构的跨境电商模拟示例，仅供开发与评测，非真实企业政策或法律意见。\n",
+        "source_type": "ingestion_api",
+        "boost": 0,
+        "hidden": false,
+        "metadata": {
+          "region": "德国站（DE），官方自营零售渠道",
+          "version": "1.0",
+          "effective_at": "2026-01-01",
+          "type": "模拟业务政策",
+          "fictional": "true",
+          "corpus": "aftercare-20261122"
+        },
+        "score": 0.24425882,
+        "is_relevant": null,
+        "relevance_explanation": null,
+        "match_highlights": [],
+        "source_types": [
+          "ingestion_api"
+        ],
+        "updated_at": "2026-11-23T15:20:33Z",
+        "primary_owners": null,
+        "secondary_owners": null,
+        "is_internet": false,
+        "file_id": null
+      }
+    ],
+    "citation_info": [
+      {
+        "type": "citation_info",
+        "citation_number": 1,
+        "document_id": "JP-WARRANTY"
+      }
+    ],
+    "message_id": 1671,
+    "chat_session_id": "6cab5f2f-1156-4ed9-9e11-948cebe236dc",
+    "incognito": false,
+    "error_msg": null
+  },
+  "source": "Actual API through web proxy; development probe, not a held-out score"
+}

@@ -1,0 +1,24 @@
+{
+  "architecture": "Agentic RAG",
+  "recorded_before_last60_predictions": true,
+  "selection_scope": "Operational selection on exposed regression. Not a statistical independent test or a preregistered scientific gate.",
+  "candidates": [
+    "agentic-v7-original60-regression-20261130",
+    "agentic-v9-original60-regression-20261130",
+    "agentic-final-direct60-20261130"
+  ],
+  "required": [
+    "60 unchanged original question IDs and dataset hash",
+    "zero request failures",
+    "zero judge failures",
+    "no citations outside actual retrieved documents",
+    "at most four tool attempts per question"
+  ],
+  "order": [
+    "higher automatic correctness mean",
+    "higher automatic citation support",
+    "lower serial P95 latency"
+  ],
+  "source_alignment": "Final running image and packaged inference sources must match the chosen evaluated version; retain unsuccessful candidates and failures.",
+  "extension": "Direct-generation candidate added before its predictions because same-model review lowered full60 quality. Interrupted review trial retained separately. Selection order unchanged."
+}

@@ -1,0 +1,26 @@
+{
+  "report_values_match_artifacts": true,
+  "runs": {
+    "acceptance-baseline-test": {
+      "sample_count": 60,
+      "requests_with_internal_search": 58
+    },
+    "acceptance-final-test": {
+      "sample_count": 60,
+      "requests_with_internal_search": 60
+    }
+  },
+  "missing_required_tool_response": {
+    "answer": "",
+    "answer_citationless": "",
+    "pre_answer_reasoning": null,
+    "tool_calls": [],
+    "top_documents": [],
+    "citation_info": [],
+    "message_id": 747,
+    "chat_session_id": "14b5b17c-7163-49a1-bdab-80ca35f29bd2",
+    "incognito": false,
+    "error_msg": "This support agent requires search and a user query"
+  },
+  "human_reviewed": false
+}

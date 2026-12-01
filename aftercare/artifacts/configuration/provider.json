@@ -1,0 +1,72 @@
+{
+  "name": "Aftercare Local",
+  "provider": "ollama_chat",
+  "api_key": null,
+  "zoom_voice_provider_id": null,
+  "api_base": "http://10.0.2.2:11445",
+  "api_version": null,
+  "custom_config": null,
+  "is_public": true,
+  "is_auto_mode": false,
+  "groups": [],
+  "personas": [],
+  "deployment_name": null,
+  "id": 1,
+  "model_configurations": [
+    {
+      "id": 1,
+      "name": "qwen3:4b",
+      "is_visible": true,
+      "supports_decisions": false,
+      "supports_chat": true,
+      "max_input_tokens": 8192,
+      "supports_image_input": false,
+      "supports_reasoning": false,
+      "supported_reasoning_efforts": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "reasoning_effort_max": null,
+      "reasoning_effort_default": null,
+      "temperature_default": 0.0,
+      "is_router": false,
+      "is_recommended_default": false,
+      "display_name": "Qwen3 4B",
+      "custom_display_name": null,
+      "provider_display_name": "Qwen (Ollama - Alibaba)",
+      "vendor": "Alibaba",
+      "version": null,
+      "region": null
+    },
+    {
+      "id": 2,
+      "name": "qwen2.5:7b",
+      "is_visible": true,
+      "supports_decisions": false,
+      "supports_chat": true,
+      "max_input_tokens": 8192,
+      "supports_image_input": false,
+      "supports_reasoning": false,
+      "supported_reasoning_efforts": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "reasoning_effort_max": null,
+      "reasoning_effort_default": null,
+      "temperature_default": 0.0,
+      "is_router": false,
+      "is_recommended_default": false,
+      "display_name": "Qwen2.5 7B",
+      "custom_display_name": null,
+      "provider_display_name": "Qwen (Ollama - Alibaba)",
+      "vendor": "Alibaba",
+      "version": null,
+      "region": null
+    }
+  ],
+  "next_model_configuration_offset": null
+}

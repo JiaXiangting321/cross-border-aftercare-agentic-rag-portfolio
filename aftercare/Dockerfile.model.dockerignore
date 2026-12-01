@@ -1,0 +1,8 @@
+**
+!backend/
+!backend/shared_configs/
+!backend/shared_configs/embedding_models.py
+!backend/model_server/
+!backend/model_server/embedding_model_loader.py
+!aftercare/
+!aftercare/Dockerfile.model

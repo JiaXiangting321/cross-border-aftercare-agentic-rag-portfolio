@@ -1,0 +1,14 @@
+FROM aftercare-backend:v5.1.3-recall1
+COPY backend/onyx/configs/chat_configs.py /app/onyx/configs/chat_configs.py
+COPY backend/onyx/chat/llm_loop.py /app/onyx/chat/llm_loop.py
+COPY backend/onyx/chat/chat_utils.py /app/onyx/chat/chat_utils.py
+COPY backend/onyx/server/query_and_chat/session_loading.py /app/onyx/server/query_and_chat/session_loading.py
+COPY backend/onyx/chat/aftercare_decision.py /app/onyx/chat/aftercare_decision.py
+COPY backend/onyx/tracing/flows.py /app/onyx/tracing/flows.py
+COPY backend/onyx/tools/tool_constructor.py /app/onyx/tools/tool_constructor.py
+COPY backend/onyx/tools/tool_runner.py /app/onyx/tools/tool_runner.py
+COPY backend/onyx/tools/tool_implementations/search/search_tool.py /app/onyx/tools/tool_implementations/search/search_tool.py
+COPY backend/onyx/tools/tool_implementations/search/aftercare_agentic.py /app/onyx/tools/tool_implementations/search/aftercare_agentic.py
+COPY backend/onyx/tools/tool_implementations/search/aftercare_agentic_state.py /app/onyx/tools/tool_implementations/search/aftercare_agentic_state.py
+
+COPY backend/onyx/chat/aftercare_answer.py /app/onyx/chat/aftercare_answer.py

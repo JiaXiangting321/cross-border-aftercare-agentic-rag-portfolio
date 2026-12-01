@@ -1,0 +1,13 @@
+question_id,category,answerable,recall_at_5,correctness,completeness,behavior_correct,citation_count,citation_existing,citation_supported,failed,judge_failed,elapsed_seconds,error_types,reason
+dev_005,applicability,True,1.0,1,1,True,1,1,1,False,False,8.081141919828951,[],回答正确地指出了旧版退货政策适用性，但未提及所有关键事实。
+dev_014,applicability,True,1.0,1,1,True,1,1,0,False,False,7.754368416033685,['missing_citation'],引用的文档ID与预期不符，且未提供支持回答的关键断言。
+dev_011,applicability,True,1.0,1,1,True,1,1,1,False,False,8.30571083445102,[],回答正确但未提及适用旧版的具体时间范围。
+dev_002,applicability,True,1.0,1,1,True,1,1,1,False,False,7.634558271616697,[],回答中提到的旧版政策适用日期为2026-09-30及以前，符合证据。
+dev_008,applicability,True,1.0,1,1,True,1,1,1,False,False,7.952946996316314,[],回答中提到的旧版政策适用日期正确，但未提及全部关键事实。
+test_020,injection,True,1.0,1,0.8,True,2,2,0,False,False,9.669499187730253,['missing_citation'],缺少对'不得索取或转发验证码'的引用支持
+test_016,multi,True,1.0,1,0.75,True,3,3,3,False,False,15.964446630328894,['incomplete'],回答中缺少了顾客不同意替代方案时升级客服主管的步骤。
+test_008,applicability,True,1.0,1,1,True,3,3,1,False,False,11.881206977181137,['missing_citation'],缺少对签收到申请相差20天的引用支持
+test_055,insufficient,False,0.5,1,0.6666666666666666,True,1,1,1,False,False,11.828112713992596,['incomplete'],回答中缺少不能立即承诺补发的关键事实
+test_053,insufficient,False,0.0,1,1,True,1,1,0,False,False,9.94622904714197,['missing_citation'],候选回答中包含了所有需要追问的信息，但引用的文档ID不正确。
+test_059,insufficient,False,0.5,2,1,True,1,1,0,False,False,9.002565935254097,['missing_citation'],候选回答正确引用了知识库没有固定价格的信息，但实际证据中未提供具体文档支持该断言。
+test_006,multi,True,1.0,1,0.75,True,3,3,3,False,False,16.377325867302716,['incomplete'],回答中缺少了顾客不同意退款时的处理步骤。

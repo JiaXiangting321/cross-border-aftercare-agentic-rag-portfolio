@@ -1,0 +1,25 @@
+{
+  "runtime_source_hashes_unchanged": {
+    "scripts/configure_agentic.py": true,
+    "scripts/evaluate_agentic.py": true,
+    "scripts/model-agentic.sh": true,
+    "scripts/compose_agentic.sh": true,
+    "compose.agentic.yml": true,
+    "../backend/onyx/chat/aftercare_decision.py": true,
+    "../backend/onyx/chat/llm_loop.py": true,
+    "../backend/onyx/tracing/flows.py": true,
+    "../backend/onyx/tools/tool_implementations/search/aftercare_agentic.py": true,
+    "../backend/onyx/tools/tool_implementations/search/aftercare_agentic_state.py": true,
+    "../backend/onyx/tools/tool_constructor.py": true,
+    "../backend/onyx/tools/tool_runner.py": true,
+    "../backend/onyx/tools/tool_implementations/search/search_tool.py": true,
+    "../backend/onyx/chat/chat_utils.py": true,
+    "../backend/onyx/server/query_and_chat/session_loading.py": true
+  },
+  "holdout_hash_unchanged": true,
+  "native_browser_passed": true,
+  "browser_report": "browser-agentic-final-20261130-v2.json",
+  "source_checks": "Ruff passed; 19 pytest checks passed; git diff --check passed",
+  "release_status": "opt-in experiment; default retained",
+  "scope": "Code, evidence and browser verification; no claim of semantic improvement or production deployment"
+}

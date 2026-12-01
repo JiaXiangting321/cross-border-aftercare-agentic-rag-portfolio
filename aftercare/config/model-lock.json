@@ -1,0 +1,26 @@
+[
+  {
+    "model": "qwen2.5:7b",
+    "purpose": "answer",
+    "manifest_file": "config/model-manifests/qwen2.5-7b.json",
+    "manifest_sha256": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "runtime_version": "0.6.8",
+    "registry": "https://registry.ollama.ai"
+  },
+  {
+    "model": "qwen2.5:14b",
+    "purpose": "judge",
+    "manifest_file": "config/model-manifests/qwen2.5-14b.json",
+    "manifest_sha256": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "runtime_version": "0.6.8",
+    "registry": "https://registry.ollama.ai"
+  },
+  {
+    "model": "qwen3:4b",
+    "purpose": "rejected_initial_and_judge_calibration",
+    "manifest_file": "config/model-manifests/qwen3-4b.json",
+    "manifest_sha256": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "runtime_version": "0.6.8",
+    "registry": "https://registry.ollama.ai"
+  }
+]

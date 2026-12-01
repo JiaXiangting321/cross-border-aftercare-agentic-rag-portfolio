@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "feature_map_stdout": "",
+  "stale_docs_stdout": "Feature map: this branch changes code owned by these components, but not their documents:\n- context-assembly (.agents/feature-map/components/context-assembly.md): backend/onyx/configs/chat_configs.py\n- llm-providers (.agents/feature-map/components/llm-providers.md): backend/onyx/configs/chat_configs.py\n- observability (.agents/feature-map/components/observability.md): backend/onyx/tracing/flows.py\nIf your change alters something a document states (an endpoint, permission, env var, default, data model field, section 4 behaviour or a section 5 contract), update that document now. If not, no action is needed. Each component is named once per session.\n",
+  "method": "Normal repository feature-map checks using a temporary Git index and temporary object store containing new referenced files. Actual repository index and objects unchanged. Default index-only check reports these unstaged new files as missing.",
+  "pre_commit": "CLI unavailable; full pre-commit not run"
+}

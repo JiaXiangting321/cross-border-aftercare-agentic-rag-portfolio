@@ -1,0 +1,12 @@
+{
+  "answer": "请问您是在哪个站点购买的？以及付款和签收的具体日期是哪天呢？这样我可以帮您查询相关政策。",
+  "answer_citationless": "请问您是在哪个站点购买的？以及付款和签收的具体日期是哪天呢？这样我可以帮您查询相关政策。",
+  "pre_answer_reasoning": null,
+  "tool_calls": [],
+  "top_documents": [],
+  "citation_info": [],
+  "message_id": 1794,
+  "chat_session_id": "f97c3141-9e3b-4345-8409-a7bbebe46ac8",
+  "incognito": false,
+  "error_msg": null
+}

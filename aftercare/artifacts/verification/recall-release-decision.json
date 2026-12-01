@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "recall_target": true,
+    "correctness": true,
+    "citation_support": true,
+    "insufficient_handling": false,
+    "request_failures": true
+  },
+  "enable_default": false,
+  "selected_profile": "policy",
+  "selected_agent_id": 5,
+  "basis": "Fixed paired-holdout acceptance gate; no ranking changes"
+}

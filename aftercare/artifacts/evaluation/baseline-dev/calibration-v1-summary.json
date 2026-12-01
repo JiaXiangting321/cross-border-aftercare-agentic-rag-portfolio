@@ -1,0 +1,408 @@
+{
+  "run": "baseline-dev",
+  "split": "dev",
+  "sample_count": 20,
+  "expected_sample_count": 20,
+  "completed_at": "2026-11-23T00:46:59.815060+08:00",
+  "concurrency": 1,
+  "retrieval_k": 5,
+  "recall_at_5": 1.0,
+  "recall_denominator": 17,
+  "correctness_mean_0_to_2": null,
+  "fully_correct_rate": null,
+  "completeness": null,
+  "judged_count": 0,
+  "judge_failure_count": 20,
+  "citation_count": 20,
+  "citation_existence_rate": 1.0,
+  "citation_support_rate": 0.0,
+  "answerable_citation_coverage": 0.9411764705882353,
+  "insufficient_handling_accuracy": null,
+  "insufficient_handling_count": 0,
+  "request_failure_rate": 0,
+  "latency_p50_seconds": 6.480201316997409,
+  "latency_p95_seconds": 8.086634997278452,
+  "human_reviewed": false,
+  "rows": [
+    {
+      "question_id": "dev_012",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 8.12878624163568,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_004",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 5.020976611413062,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_010",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 5.413601713255048,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_005",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 7.571840922348201,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_014",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 7.528253832831979,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_006",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 2,
+      "citation_existing": 2,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 7.577129098586738,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_016",
+      "category": "development",
+      "answerable": false,
+      "recall_at_5": 0.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 1.209281268529594,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_009",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 8.086634997278452,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_018",
+      "category": "development",
+      "answerable": false,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 2,
+      "citation_existing": 2,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 5.946620748378336,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_020",
+      "category": "development",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 6.480201316997409,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_003",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 7.690197911113501,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_015",
+      "category": "multi",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 6.393448932096362,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_007",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 4.979028950445354,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_011",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 2,
+      "citation_existing": 2,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 7.3824091497808695,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_001",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 4.959998271428049,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_002",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 7.894014189951122,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_013",
+      "category": "direct",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 4.226221485994756,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_008",
+      "category": "applicability",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 7.2626734068617225,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_017",
+      "category": "development",
+      "answerable": false,
+      "recall_at_5": 0.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 0,
+      "citation_existing": 0,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 1.5172690488398075,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    },
+    {
+      "question_id": "dev_019",
+      "category": "development",
+      "answerable": true,
+      "recall_at_5": 1.0,
+      "correctness": null,
+      "completeness": null,
+      "behavior_correct": null,
+      "citation_count": 1,
+      "citation_existing": 1,
+      "citation_supported": 0,
+      "failed": false,
+      "judge_failed": true,
+      "elapsed_seconds": 6.6472890470176935,
+      "error_types": [
+        "judge_failure"
+      ],
+      "reason": "裁判失败，分数未计入质量均值"
+    }
+  ]
+}

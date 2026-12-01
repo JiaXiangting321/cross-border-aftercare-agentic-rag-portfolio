@@ -1,0 +1,6 @@
+{
+  "status": "intentionally_stopped_development_trial",
+  "completed_predictions": 24,
+  "planned": 60,
+  "reason": "Full prior review experiment regressed quality and latency. Retain this partial trial and all records; final full60 uses direct generation with deterministic source/window checks. No partial score is reported as complete."
+}

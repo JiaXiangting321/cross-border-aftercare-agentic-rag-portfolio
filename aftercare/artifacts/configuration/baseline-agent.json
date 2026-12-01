@@ -1,0 +1,58 @@
+{
+  "id": 1,
+  "name": "售后评测基线",
+  "description": "模拟售后知识问答的原始基线配置。",
+  "tools": [
+    {
+      "id": 1,
+      "name": "internal_search",
+      "description": "The Search Action allows the agent to search through connected knowledge to help build an answer.",
+      "definition": null,
+      "display_name": "Internal Search",
+      "in_code_tool_id": "SearchTool",
+      "custom_headers": null,
+      "passthrough_auth": false,
+      "mcp_server_id": null,
+      "user_id": null,
+      "oauth_config_id": null,
+      "oauth_config_name": null,
+      "enabled": true,
+      "user_enabled_in_chat": true,
+      "default_chat_enabled": null,
+      "permissions": {},
+      "chat_selectable": true,
+      "agent_creation_selectable": true,
+      "default_enabled": false
+    }
+  ],
+  "starter_messages": null,
+  "document_sets": [],
+  "hierarchy_node_count": 0,
+  "attached_document_count": 0,
+  "knowledge_sources": [],
+  "default_model_configuration_id": null,
+  "uploaded_image_id": null,
+  "icon_name": null,
+  "is_public": true,
+  "is_listed": true,
+  "display_priority": null,
+  "is_featured": false,
+  "builtin_persona": false,
+  "labels": [],
+  "owner": {
+    "id": "3c3f2e2d-fb47-4250-90b2-2ee68d129551",
+    "email": "admin_user@example.com"
+  },
+  "owner_group": null,
+  "user_permission": "OWNER",
+  "permissions": {
+    "edit": true,
+    "share": true,
+    "view_stats": true,
+    "delete": true,
+    "publish": true,
+    "feature": true,
+    "list": true,
+    "reorder": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-11-30T19:53:33.322172+08:00",
+  "requested_final_architecture": "Agentic RAG",
+  "primary_dataset": "test.jsonl",
+  "sample_count": 60,
+  "sha256": "3190c0ceba84bef4dddecd892cf53ec3bb14e0f7e2f1047b4b513279b8f1d84e",
+  "evaluation_status": "Previously exposed regression set; not new unseen evaluation",
+  "baseline": "agentic-v1-original60-regression-20261130",
+  "reference_default": "acceptance-final-test",
+  "development": "dev.jsonl plus diagnosed failure classes; no gold read by inference",
+  "invariants": [
+    "same 40-policy corpus",
+    "same 60 questions and unchanged gold",
+    "same fixed judge prompt and weights",
+    "no lookup by question IDs or answer templates",
+    "retain all failed and intermediate runs",
+    "native proxy API, ACL, citations and persisted tool calls"
+  ],
+  "optimization_focus": [
+    "unnecessary clarification",
+    "evidence and citation binding",
+    "unsupported claims",
+    "safety and capability boundary routing"
+  ],
+  "delivery": "Final default and reproducible startup use Agentic; retain old variants for rollback and label remaining limitations"
+}

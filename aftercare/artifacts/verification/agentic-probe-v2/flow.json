@@ -1,0 +1,12 @@
+{
+  "answer": "",
+  "answer_citationless": "",
+  "pre_answer_reasoning": null,
+  "tool_calls": [],
+  "top_documents": [],
+  "citation_info": [],
+  "message_id": 1689,
+  "chat_session_id": "de928e17-0f45-4499-9d11-a1e04fc163dd",
+  "incognito": false,
+  "error_msg": "litellm.InternalServerError: Ollama_chatException - {\"error\":\"llama runner process has terminated: CUDA error\"}"
+}

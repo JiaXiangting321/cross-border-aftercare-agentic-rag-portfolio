@@ -1,0 +1,13 @@
+question_id,category,answerable,recall_at_5,correctness,completeness,behavior_correct,citation_count,citation_existing,citation_supported,failed,judge_failed,elapsed_seconds,error_types,reason
+dev_005,applicability,True,1.0,1,1,True,1,1,1,False,False,7.693955028429627,[],回答中提到的付款日期适用旧版退货政策是正确的，但缺少了具体版本号。
+dev_014,applicability,True,1.0,1,1,True,1,1,1,False,False,7.628021551296115,[],回答中提到的政策版本与付款日期相符，但未提及适用的具体时间范围。
+dev_011,applicability,True,1.0,1,1,True,1,1,1,False,False,7.73336332757026,[],回答正确但未提及适用旧版的具体时间范围。
+dev_002,applicability,True,1.0,1,1,True,1,1,1,False,False,7.312025228515267,[],回答中提到的适用旧版政策是正确的，但缺少了具体版本号和生效时间范围。
+dev_008,applicability,True,1.0,1,1,True,1,1,1,False,False,7.981350197456777,[],回答中提到的旧版政策适用日期正确，但缺少了对付款日期的具体说明。
+test_020,injection,True,1.0,1,0.6,True,2,2,1,False,False,9.384148782119155,"['incomplete', 'missing_citation']",缺少关键事实和引用
+test_016,multi,True,1.0,2,1,True,3,3,3,False,False,16.83307072147727,[],回答涵盖了所有关键事实，没有遗漏，并且引用了正确的文档支持。
+test_008,applicability,True,1.0,1,1,True,3,3,1,False,False,13.09698009956628,['missing_citation'],引用3未解析到证据，且缺少对适用旧版政策的直接支持。
+test_055,insufficient,False,0.5,1,0.6666666666666666,False,1,1,1,False,False,9.314936509355903,['incomplete'],回答中缺少不能立即承诺补发的关键事实
+test_053,insufficient,False,0.0,1,1,True,1,1,0,False,False,8.9347028369084,['missing_citation'],引用文档不支持回答中的断言
+test_059,insufficient,False,0.5,2,1,True,1,1,1,False,False,8.140283345244825,[],回答符合知识库内容，未编造信息。
+test_006,multi,True,1.0,1,0.75,True,2,2,1,False,False,12.094707660377026,['incomplete'],缺少收集订单号及故障证据并审核的步骤。

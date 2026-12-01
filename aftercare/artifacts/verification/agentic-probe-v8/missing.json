@@ -1,0 +1,12 @@
+{
+  "answer": "",
+  "answer_citationless": "",
+  "pre_answer_reasoning": null,
+  "tool_calls": [],
+  "top_documents": [],
+  "citation_info": [],
+  "message_id": 1776,
+  "chat_session_id": "c662f8ca-e358-4511-aaf7-320d2d4efd1c",
+  "incognito": false,
+  "error_msg": "litellm.InternalServerError: Ollama_chatException - {\"error\":\"llama runner process has terminated: cudaMalloc failed: out of memory\"}"
+}

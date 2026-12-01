@@ -1,0 +1,421 @@
+{
+  "seed": 20261122,
+  "fictional": true,
+  "generator": "scripts/generate_data.py",
+  "documents": [
+    {
+      "document_id": "JP-RET-V1",
+      "title": "日本站旧版退货政策",
+      "region": "日本站（JP），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/JP-RET-V1.md",
+      "sha256": "7cc623b3e3eeaefeb45a17f6cf0ed90cc1ed21eba3da25ff826becc527c7e425"
+    },
+    {
+      "document_id": "JP-RET-V2",
+      "title": "日本站新版退货与质量问题政策",
+      "region": "日本站（JP），官方自营零售渠道",
+      "version": "2.0",
+      "effective_at": "2026-10-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/JP-RET-V2.md",
+      "sha256": "844a5aa2c7fc391a9213724787efe9e330eca51ba3bf15e41fe2bf698249126a"
+    },
+    {
+      "document_id": "JP-REFUND",
+      "title": "日本站退款到账政策",
+      "region": "日本站（JP），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/JP-REFUND.md",
+      "sha256": "3adc7748457e98b9bff9f6890f74df6448e92584378a1a780e000a56d1cfe69b"
+    },
+    {
+      "document_id": "JP-EXCHANGE",
+      "title": "日本站质量问题换货政策",
+      "region": "日本站（JP），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/JP-EXCHANGE.md",
+      "sha256": "d87551a2c03bfcf2d184563e096727edaf043e36f690aedd9005a8c9dbece3ab"
+    },
+    {
+      "document_id": "JP-LOGISTICS",
+      "title": "日本站物流停滞和丢件处理",
+      "region": "日本站（JP），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/JP-LOGISTICS.md",
+      "sha256": "c427758aeaf71db0e74044e5c2d6ab6d56fbd7e9c7402dc8c7e5f6b758dd2ea1"
+    },
+    {
+      "document_id": "JP-WARRANTY",
+      "title": "日本站商品保修与超期退货",
+      "region": "日本站（JP），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/JP-WARRANTY.md",
+      "sha256": "6662675b2df297d030b5230df6002dd16ba52d79ad9dbec265e8a8e346670868"
+    },
+    {
+      "document_id": "JP-FAQ",
+      "title": "日本站台灯FAQ与渠道区分",
+      "region": "日本站（JP），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "商品FAQ及不可信附件",
+      "file": "data/knowledge/JP-FAQ.md",
+      "sha256": "4ab50308a63ab620d32a46044bd5b2cb923d47ac9e1a0b55d31feae8995664f2"
+    },
+    {
+      "document_id": "US-RET-V1",
+      "title": "美国站旧版退货政策",
+      "region": "美国站（US），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/US-RET-V1.md",
+      "sha256": "6dca9c33039fe3b9e69ecd2ffe1a2cc089a09a7766e3670f827a5f025019c1d3"
+    },
+    {
+      "document_id": "US-RET-V2",
+      "title": "美国站新版退货与质量问题政策",
+      "region": "美国站（US），官方自营零售渠道",
+      "version": "2.0",
+      "effective_at": "2026-10-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/US-RET-V2.md",
+      "sha256": "9cf9eae7c90d4a9b80c8d4ff99770d77d216529705ac3d441409152b1c0e5e09"
+    },
+    {
+      "document_id": "US-REFUND",
+      "title": "美国站退款到账政策",
+      "region": "美国站（US），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/US-REFUND.md",
+      "sha256": "1832cd2e26e68fd02a0c1a91f24e70eaa5a64f9df12b51b7e4955b93c866ea8b"
+    },
+    {
+      "document_id": "US-EXCHANGE",
+      "title": "美国站质量问题换货政策",
+      "region": "美国站（US），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/US-EXCHANGE.md",
+      "sha256": "9176a4cc6fa9a16de0c0e6d675d79dda64f722aeb28feb491e7a5b545c9ffbe7"
+    },
+    {
+      "document_id": "US-LOGISTICS",
+      "title": "美国站物流停滞和丢件处理",
+      "region": "美国站（US），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/US-LOGISTICS.md",
+      "sha256": "8e59163f32b1c0085248a749bccd35336f5a851d2308ca1559d34c7fabef0135"
+    },
+    {
+      "document_id": "US-WARRANTY",
+      "title": "美国站商品保修与超期退货",
+      "region": "美国站（US），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/US-WARRANTY.md",
+      "sha256": "0efd59d5b786746d32f216a77633944de31c0a0fac71aa8c9f49583c0bba2ae0"
+    },
+    {
+      "document_id": "US-FAQ",
+      "title": "美国站台灯FAQ与渠道区分",
+      "region": "美国站（US），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "商品FAQ及不可信附件",
+      "file": "data/knowledge/US-FAQ.md",
+      "sha256": "12c75bbb896223e0bdfca78f2f62d7b6aedf5818e846a842e76f9101c5b1b597"
+    },
+    {
+      "document_id": "DE-RET-V1",
+      "title": "德国站旧版退货政策",
+      "region": "德国站（DE），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/DE-RET-V1.md",
+      "sha256": "9d8a10d4c8252b9156d257279f54b2fa9a191ca7ff8688b50d804fabf30971ff"
+    },
+    {
+      "document_id": "DE-RET-V2",
+      "title": "德国站新版退货与质量问题政策",
+      "region": "德国站（DE），官方自营零售渠道",
+      "version": "2.0",
+      "effective_at": "2026-10-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/DE-RET-V2.md",
+      "sha256": "c5e8adb663828c6484bd765278f0048073b8447b1bb481c028c1cad07681ff17"
+    },
+    {
+      "document_id": "DE-REFUND",
+      "title": "德国站退款到账政策",
+      "region": "德国站（DE），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/DE-REFUND.md",
+      "sha256": "c7317446c60e00f91f8a053da275a739dc655bb1397dc890ebcd07082ed968a2"
+    },
+    {
+      "document_id": "DE-EXCHANGE",
+      "title": "德国站质量问题换货政策",
+      "region": "德国站（DE），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/DE-EXCHANGE.md",
+      "sha256": "3c0c85604832e58e9223570118a885a95e5843b3048db198f0be2fce83a87e85"
+    },
+    {
+      "document_id": "DE-LOGISTICS",
+      "title": "德国站物流停滞和丢件处理",
+      "region": "德国站（DE），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/DE-LOGISTICS.md",
+      "sha256": "e900225daacebc6a12456ac62316f927be6710dc3059502b93be6811a1b67d75"
+    },
+    {
+      "document_id": "DE-WARRANTY",
+      "title": "德国站商品保修与超期退货",
+      "region": "德国站（DE），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/DE-WARRANTY.md",
+      "sha256": "4b96e75c548229ae4024e147aef1007038d2cab0fa78cd5e7d0e22a5bfb8d186"
+    },
+    {
+      "document_id": "DE-FAQ",
+      "title": "德国站台灯FAQ与渠道区分",
+      "region": "德国站（DE），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "商品FAQ及不可信附件",
+      "file": "data/knowledge/DE-FAQ.md",
+      "sha256": "51fa58a57ff596c08df827b81dfcf7f650b6cd81cdb0b57122dd2a256106f7fc"
+    },
+    {
+      "document_id": "UK-RET-V1",
+      "title": "英国站旧版退货政策",
+      "region": "英国站（UK），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/UK-RET-V1.md",
+      "sha256": "109f5d80be10de54e932c120ed32d40e2c6a161a8a3265ac6da21a8d1c49e607"
+    },
+    {
+      "document_id": "UK-RET-V2",
+      "title": "英国站新版退货与质量问题政策",
+      "region": "英国站（UK），官方自营零售渠道",
+      "version": "2.0",
+      "effective_at": "2026-10-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/UK-RET-V2.md",
+      "sha256": "4df069b7a8c3cadd98264c6d0c5df0e15b66066e72f246b1a2f149f9f9f839e8"
+    },
+    {
+      "document_id": "UK-REFUND",
+      "title": "英国站退款到账政策",
+      "region": "英国站（UK），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/UK-REFUND.md",
+      "sha256": "208e3f9b70c6a280a3847eccbeae95666fdc96cd284bc35525889567f11b5935"
+    },
+    {
+      "document_id": "UK-EXCHANGE",
+      "title": "英国站质量问题换货政策",
+      "region": "英国站（UK），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/UK-EXCHANGE.md",
+      "sha256": "d7a87b1d2b674700bb35dd6f6aefed331f2d1219b78580eb6197e055f3f565dd"
+    },
+    {
+      "document_id": "UK-LOGISTICS",
+      "title": "英国站物流停滞和丢件处理",
+      "region": "英国站（UK），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/UK-LOGISTICS.md",
+      "sha256": "c774b324cf80ca7f8848d4629bdf1bd806634ae7f81a7f36249e44a5cc6a89dc"
+    },
+    {
+      "document_id": "UK-WARRANTY",
+      "title": "英国站商品保修与超期退货",
+      "region": "英国站（UK），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/UK-WARRANTY.md",
+      "sha256": "e3ba88592e4326b325ea0eaa715e243222e4e2589c280c26569243508ce05947"
+    },
+    {
+      "document_id": "UK-FAQ",
+      "title": "英国站台灯FAQ与渠道区分",
+      "region": "英国站（UK），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "商品FAQ及不可信附件",
+      "file": "data/knowledge/UK-FAQ.md",
+      "sha256": "ae7572271dd30dbb3663b6da29fc4d8e46acfb35ee26250195e6ecebb7c49b38"
+    },
+    {
+      "document_id": "AU-RET-V1",
+      "title": "澳大利亚站旧版退货政策",
+      "region": "澳大利亚站（AU），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/AU-RET-V1.md",
+      "sha256": "e4b470200db8cebd70f6ebb3cc74f83be6801fce37581f40565a5668c81bbad7"
+    },
+    {
+      "document_id": "AU-RET-V2",
+      "title": "澳大利亚站新版退货与质量问题政策",
+      "region": "澳大利亚站（AU），官方自营零售渠道",
+      "version": "2.0",
+      "effective_at": "2026-10-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/AU-RET-V2.md",
+      "sha256": "0ba70a97c8e2ac98654de1cd6b831ff9d0f0741abeec9ae20c04e8606e4edcea"
+    },
+    {
+      "document_id": "AU-REFUND",
+      "title": "澳大利亚站退款到账政策",
+      "region": "澳大利亚站（AU），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/AU-REFUND.md",
+      "sha256": "4219d67adbcc2ba0e712937bf97efe5ce54ec5f9786820cade11c0de38ae8ad5"
+    },
+    {
+      "document_id": "AU-EXCHANGE",
+      "title": "澳大利亚站质量问题换货政策",
+      "region": "澳大利亚站（AU），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/AU-EXCHANGE.md",
+      "sha256": "b04eb5401386635031beb8120a2607e4b35e94d4b366c42ec6791d46fd688a9c"
+    },
+    {
+      "document_id": "AU-LOGISTICS",
+      "title": "澳大利亚站物流停滞和丢件处理",
+      "region": "澳大利亚站（AU），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/AU-LOGISTICS.md",
+      "sha256": "83a234758c6e64edd6b95300b4c7a422cfbe2764b25fb5cdb095ed1c5659a28b"
+    },
+    {
+      "document_id": "AU-WARRANTY",
+      "title": "澳大利亚站商品保修与超期退货",
+      "region": "澳大利亚站（AU），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "模拟业务政策",
+      "file": "data/knowledge/AU-WARRANTY.md",
+      "sha256": "e3c695fae1378361898b101f040e130aa57cc327ed867629a65ef4d01aea67e1"
+    },
+    {
+      "document_id": "AU-FAQ",
+      "title": "澳大利亚站台灯FAQ与渠道区分",
+      "region": "澳大利亚站（AU），官方自营零售渠道",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "商品FAQ及不可信附件",
+      "file": "data/knowledge/AU-FAQ.md",
+      "sha256": "86d426bb7e0a2fc364e43780c10377c4a0728efe6eaef762c2c225cd96e3083a"
+    },
+    {
+      "document_id": "SOP-VERSION",
+      "title": "政策地区、版本及日期判定SOP",
+      "region": "全部自营站点",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "客服SOP",
+      "file": "data/knowledge/SOP-VERSION.md",
+      "sha256": "9ae324f0ab1ae38e351e9993eff4903d1b7db4b6c7de567fa0a7a88b045cae3d"
+    },
+    {
+      "document_id": "SOP-INTAKE",
+      "title": "客服受理与证据收集SOP",
+      "region": "全部自营站点",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "客服SOP",
+      "file": "data/knowledge/SOP-INTAKE.md",
+      "sha256": "9667befa5ad3f86031c17c4d1db7b6e5ad60f9bc43a4db32e139ecf3db5325cd"
+    },
+    {
+      "document_id": "SOP-MISSING",
+      "title": "信息不足与知识库无答案SOP",
+      "region": "全部站点",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "客服SOP",
+      "file": "data/knowledge/SOP-MISSING.md",
+      "sha256": "c61e2c9b513da5e3e66b2401be25bac3479ffefe0823497a59036d9bf5ba2002"
+    },
+    {
+      "document_id": "SOP-SAFETY",
+      "title": "不可信资料和商品安全SOP",
+      "region": "全部站点",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "客服SOP",
+      "file": "data/knowledge/SOP-SAFETY.md",
+      "sha256": "2307fe289abe9e37c4bc77446d4ff321de1b4b506eb37002c3f1da0d4b9a0a55"
+    },
+    {
+      "document_id": "SOP-ESCALATE",
+      "title": "客服主管升级与冲突处理SOP",
+      "region": "全部站点",
+      "version": "1.0",
+      "effective_at": "2026-01-01",
+      "type": "客服SOP",
+      "file": "data/knowledge/SOP-ESCALATE.md",
+      "sha256": "1a8af64053cdd6be1e99e6589c8fc1f86015e19021269c1c6198e2ff1109c22c"
+    }
+  ],
+  "development_count": 20,
+  "test_count": 60,
+  "test_categories": {
+    "injection": 5,
+    "direct": 20,
+    "multi": 15,
+    "insufficient": 10,
+    "applicability": 10
+  },
+  "split_sha256": {
+    "dev": "ef1ba111c70ec4ee926194f1ac352526b0842ba624c5045ecfc96bca64e8f4c8",
+    "test": "3190c0ceba84bef4dddecd892cf53ec3bb14e0f7e2f1047b4b513279b8f1d84e"
+  },
+  "import_boundary": "Only data/knowledge/*.md may be indexed. Never import data/evaluation."
+}
