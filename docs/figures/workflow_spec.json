@@ -1,0 +1,377 @@
+{
+  "project": "aftercare",
+  "title": "Cross-border aftercare",
+  "subtitle": "Agentic RAG with policy evidence and date tools",
+  "width_mm": 183,
+  "height_mm": 151,
+  "sections": [
+    {
+      "label": "a",
+      "title": "政策知识入库",
+      "y": 128,
+      "right": "OFFLINE KNOWLEDGE"
+    },
+    {
+      "label": "b",
+      "title": "受约束的 Agent 执行",
+      "y": 100,
+      "right": "ONLINE DECISION LOOP"
+    },
+    {
+      "label": "c",
+      "title": "证据回答与后端交付",
+      "y": 51,
+      "right": "ANSWER & DELIVERY"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "corpus",
+      "x": 5,
+      "y": 108,
+      "w": 44,
+      "h": 15,
+      "title": "版本化政策语料",
+      "en": "Policy corpus",
+      "detail": "5 个站点 · 40 篇模拟政策",
+      "tone": "blue"
+    },
+    {
+      "id": "ingest",
+      "x": 65,
+      "y": 108,
+      "w": 49,
+      "h": 15,
+      "title": "元数据与文档处理",
+      "en": "Metadata & document processing",
+      "detail": "地区 / 版本 / 生效日期",
+      "tone": "blue"
+    },
+    {
+      "id": "index",
+      "x": 130,
+      "y": 108,
+      "w": 48,
+      "h": 15,
+      "title": "混合检索索引",
+      "en": "OpenSearch index",
+      "detail": "Keyword + vector retrieval",
+      "tone": "blue"
+    },
+    {
+      "id": "api",
+      "x": 5,
+      "y": 78,
+      "w": 34,
+      "h": 16,
+      "title": "后端入口",
+      "en": "FastAPI gateway",
+      "detail": "鉴权 · 会话上下文",
+      "tone": "blue"
+    },
+    {
+      "id": "planner",
+      "x": 48,
+      "y": 78,
+      "w": 37,
+      "h": 16,
+      "title": "Agent 动作决策",
+      "en": "Schema-constrained planner",
+      "detail": "检索 / 日期 / 追问 / 回答",
+      "tone": "teal"
+    },
+    {
+      "id": "tools",
+      "x": 96,
+      "y": 78,
+      "w": 37,
+      "h": 16,
+      "title": "真实工具执行",
+      "en": "Search + date tools",
+      "detail": "权限过滤 · 业务日期",
+      "tone": "teal"
+    },
+    {
+      "id": "obs",
+      "x": 145,
+      "y": 78,
+      "w": 33,
+      "h": 16,
+      "title": "工具观察",
+      "en": "Observation",
+      "detail": "真实结果与执行状态",
+      "tone": "teal"
+    },
+    {
+      "id": "evidence",
+      "x": 5,
+      "y": 29,
+      "w": 37,
+      "h": 16,
+      "title": "来源与片段绑定",
+      "en": "Evidence binding",
+      "detail": "原文片段 · 引用映射",
+      "tone": "blue"
+    },
+    {
+      "id": "window",
+      "x": 50,
+      "y": 29,
+      "w": 39,
+      "h": 16,
+      "title": "政策时间窗口",
+      "en": "Source-based window check",
+      "detail": "期限与实际日期差比较",
+      "tone": "blue"
+    },
+    {
+      "id": "generate",
+      "x": 97,
+      "y": 29,
+      "w": 38,
+      "h": 16,
+      "title": "有据生成",
+      "en": "Grounded generation",
+      "detail": "本地 Qwen2.5 14B",
+      "tone": "teal"
+    },
+    {
+      "id": "stream",
+      "x": 143,
+      "y": 29,
+      "w": 35,
+      "h": 16,
+      "title": "流式输出与保存",
+      "en": "SSE + persistence",
+      "detail": "引用展示 · 会话恢复",
+      "tone": "blue"
+    }
+  ],
+  "edges": [
+    {
+      "points": [
+        [
+          49.8,
+          115.5
+        ],
+        [
+          64.2,
+          115.5
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          114.8,
+          115.5
+        ],
+        [
+          129.2,
+          115.5
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          39.8,
+          86
+        ],
+        [
+          47.2,
+          86
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          85.8,
+          86
+        ],
+        [
+          95.2,
+          86
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          133.8,
+          86
+        ],
+        [
+          144.2,
+          86
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          161.5,
+          77.2
+        ],
+        [
+          161.5,
+          70
+        ],
+        [
+          76,
+          70
+        ],
+        [
+          76,
+          77.2
+        ]
+      ],
+      "kind": "execution",
+      "label": "Observation → 再次决策",
+      "label_xy": [
+        119,
+        72.2
+      ]
+    },
+    {
+      "points": [
+        [
+          57,
+          77.2
+        ],
+        [
+          57,
+          55.5
+        ],
+        [
+          43.5,
+          55.5
+        ],
+        [
+          43.5,
+          47.5
+        ],
+        [
+          23.5,
+          47.5
+        ],
+        [
+          23.5,
+          45.8
+        ]
+      ],
+      "kind": "execution",
+      "label": "选择回答",
+      "label_xy": [
+        34,
+        57.5
+      ]
+    },
+    {
+      "points": [
+        [
+          42.8,
+          37
+        ],
+        [
+          49.2,
+          37
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          89.8,
+          37
+        ],
+        [
+          96.2,
+          37
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          135.8,
+          37
+        ],
+        [
+          142.2,
+          37
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          154,
+          107.2
+        ],
+        [
+          154,
+          104
+        ],
+        [
+          114.5,
+          104
+        ],
+        [
+          114.5,
+          94.8
+        ]
+      ],
+      "kind": "knowledge",
+      "label": null,
+      "label_xy": null
+    }
+  ],
+  "notes": [
+    {
+      "x": 95,
+      "y": 62.5,
+      "text": "Harness  ·  Schema / 工具预算 / 重复拦截",
+      "size": 6.2
+    },
+    {
+      "x": 95,
+      "y": 58.5,
+      "text": "日期来源 / 上下文控制 / 权限与引用约束",
+      "size": 6.2
+    }
+  ],
+  "footer": {
+    "y": 9,
+    "h": 12,
+    "title": "评测与验证",
+    "text": "60 题回归  ·  逐题预测与工具轨迹  ·  自动评分  ·  浏览器验收"
+  },
+  "legend": "实线：执行与数据传递    虚线：知识索引供给",
+  "caption": "结构图展示当前执行链路；时间窗口满足不等于满足全部售后条件。"
+}
