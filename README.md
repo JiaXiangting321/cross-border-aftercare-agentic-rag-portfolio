@@ -131,3 +131,8 @@ Agent ID和裁判服务地址应与当前部署一致；上述数字对应已保
 当前没有真实订单查询、退款执行、MCP或多Agent协作；答案仍需要核对。通用鉴权、数据库会话、原生检索及流式基础设施属于复用能力，业务Agent、检索修复、日期与证据约束、测评接口和恢复适配是本项目工作。
 
 基础设施来源与贡献见[UPSTREAM](aftercare/UPSTREAM.md)，原始介绍见[README.upstream.md](README.upstream.md)。保留原有[LICENSE](LICENSE)及各目录许可，附加许可目录不能一概视为MIT。源码快照和文件哈希见[EXPORT_MANIFEST.json](EXPORT_MANIFEST.json)。
+
+
+## V5 真实数据试点
+
+[运行手册与评测范围](platform/realdata/README.md) · [公开版实测报告](platform/realdata/PILOT-RESULTS.md)
