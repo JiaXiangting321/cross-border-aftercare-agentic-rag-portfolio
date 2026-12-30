@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="跨境售后智能助手与 AI 商品审核官交互演示。体验历史推理回放、政策时限计算和双面标称重量判定。">
+  <title>跨境电商 AI · 项目演示</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/demo.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#projects">跳到交互区</a>
+  <header class="shell site-header">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">▦</span> 跨境电商 AI</a>
+    <a class="plain-link" href="#reports">代码与实测 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="shell" id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">跨境电商<br><em>AI 项目演示</em></h1>
+        <p>查售后政策、计算退货时限，或用多图证据审核包装重量。</p>
+      </div>
+      <aside class="hero-map" aria-label="可操作的项目">
+        <a class="project-link" href="#aftercare"><span><strong>跨境售后智能助手</strong><small>政策检索 · Agent 决策 · 日期工具</small></span><span aria-hidden="true">↘</span></a>
+        <a class="project-link" href="#auditor"><span><strong>AI 商品审核官</strong><small>多图读数 · 证据索引 · 规则判定</small></span><span aria-hidden="true">↘</span></a>
+      </aside>
+    </section>
+    <noscript><p>此演示需要 JavaScript 来回放案例和运行规则。</p></noscript>
+    <section id="projects" aria-label="项目交互区">
+      <nav class="tabs" aria-label="选择项目">
+        <a href="#aftercare" id="aftercare-tab" aria-current="true">跨境售后</a>
+        <a href="#auditor" id="auditor-tab">商品审核</a>
+      </nav>
+      <div id="demo-error" class="error" role="alert" hidden>示例数据加载失败。请刷新后重试。</div>
+      <section id="aftercare" class="workspace" aria-labelledby="aftercare-title">
+        <header class="section-heading"><div><h2 id="aftercare-title">跨境售后智能助手</h2><p>用同一条问题对比普通 RAG 和 Agentic RAG。</p></div><span class="status">V4 推理回放</span></header>
+        <div class="surface">
+          <label for="case-select">选择案例</label>
+          <select id="case-select" disabled></select>
+          <div class="prompt"><span>客服提问</span><p id="case-question">正在读取归档案例…</p></div>
+          <div class="comparison" id="case-comparison" aria-live="polite"></div>
+        </div>
+        <section class="surface tool" aria-labelledby="calendar-title">
+          <div class="section-heading"><div><h3 id="calendar-title">试算退货窗口</h3><p>美国站模拟自营零售政策。改动日期后，浏览器实时选择政策版本并计算天数。</p></div><span class="status live">即时计算</span></div>
+          <form id="calendar-form">
+            <div class="fields dates">
+              <label>付款日 <input name="paid" type="date" value="2026-10-03" required></label>
+              <label>签收日 <input name="received" type="date" value="2026-10-09" required></label>
+              <label>申请日 <input name="applied" type="date" value="2026-11-23" required></label>
+            </div>
+            <button type="submit">计算退货窗口</button>
+          </form>
+          <div class="result" id="calendar-result" aria-live="polite"></div>
+        </section>
+      </section>
+      <section id="auditor" class="workspace" aria-labelledby="auditor-title" hidden>
+        <header class="section-heading"><div><h2 id="auditor-title">AI 商品审核官</h2><p>查看图像读数和复核分支，再调节双面重量验证规则。</p></div><span class="status">V4 合成材料回放</span></header>
+        <div class="surface">
+          <label for="image-select">选择包装样本</label>
+          <select id="image-select" disabled></select>
+          <div class="image-review">
+            <figure><img id="sample-image" width="256" height="256" alt="合成包装重量卡" hidden><figcaption>归档输入 · 合成克重卡</figcaption></figure>
+            <div id="image-facts" class="image-facts" aria-live="polite"></div>
+          </div>
+        </div>
+        <section class="surface tool" aria-labelledby="rule-title">
+          <div class="section-heading"><div><h3 id="rule-title">验证双面重量规则</h3><p>R041 v3.0。换算成克后，差值不得超过较大值的 1%，含等于阈值。</p></div><span class="status live">即时计算</span></div>
+          <div class="presets" aria-label="阈值示例">
+            <button type="button" class="secondary" data-weight="equal">恰好 1%</button>
+            <button type="button" class="secondary" data-weight="over">超出 1%</button>
+            <button type="button" class="secondary" data-weight="missing">缺少背面</button>
+          </div>
+          <form id="rule-form">
+            <div class="fields weights">
+              <div class="pair"><label>正面读数 <input name="front" type="text" inputmode="decimal" maxlength="18" value="100"></label><label>单位 <select name="frontUnit"><option>g</option><option>kg</option><option>mg</option></select></label></div>
+              <div class="pair"><label>背面读数 <input name="back" type="text" inputmode="decimal" maxlength="18" value="0.099"></label><label>单位 <select name="backUnit"><option>g</option><option selected>kg</option><option>mg</option></select></label></div>
+            </div>
+            <button type="submit">执行 R041</button>
+          </form>
+          <div class="result" id="rule-result" aria-live="polite"></div>
+        </section>
+      </section>
+    </section>
+    <footer id="reports" class="references">
+      <div><h2>代码与实测</h2><p>公开演示使用模拟政策、合成材料和已归档输出。两个计算器在浏览器执行，无需登录或上传数据。</p></div>
+      <div class="report-links">
+        <a href="https://github.com/JiaXiangting321/cross-border-aftercare-agentic-rag-portfolio/blob/v5.0.0-realdata-pilot.1/platform/realdata/PILOT-RESULTS.md">售后实测报告 <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/JiaXiangting321/ai-product-auditor/blob/v5.0.0-realdata-pilot.1/platform/realdata/PILOT-RESULTS.md">审核实测报告 <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
